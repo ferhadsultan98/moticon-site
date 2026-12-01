@@ -1,7 +1,6 @@
 import metadata from "@/moticon/metadata.json";
 import * as MoticonIcons from "@/moticon";
-import type { MoticonIconProps } from "@/moticon";
-import type { ComponentType } from "react";
+import type { MoticonIcon } from "@/moticon";
 
 export interface IconMeta {
   name: string;
@@ -19,10 +18,8 @@ export interface IconMeta {
 
 export const iconMeta = metadata as IconMeta[];
 
-export const iconComponents = MoticonIcons as unknown as Record<
-  string,
-  ComponentType<MoticonIconProps>
->;
+/** Only use from client components: on the server these are client references. */
+export const iconComponents = MoticonIcons as unknown as Record<string, MoticonIcon>;
 
 export function getIconComponent(name: string) {
   return iconComponents[name];

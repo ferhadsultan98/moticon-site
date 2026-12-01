@@ -1,67 +1,66 @@
 import { Code, Coffee, Heart, Star } from "@/moticon";
+import { GITHUB_URL } from "@/lib/site";
 
 const supportOptions = [
   {
+    title: "Star it on GitHub",
+    body: "The quickest way to help more people find the library.",
+    label: "Open GitHub",
+    href: GITHUB_URL,
+    Icon: Star,
+  },
+  {
     title: "Sponsor moticon",
-    body: "Help fund new icon mechanics and accessibility work.",
-    label: "Sponsors · soon",
+    body: "Help fund new icons, motion and accessibility work.",
+    label: "Coming soon",
     Icon: Heart,
   },
   {
     title: "Buy me a coffee",
     body: "A small thank-you for keeping the library open source.",
-    label: "Coffee · soon",
+    label: "Coming soon",
     Icon: Coffee,
-  },
-  {
-    title: "One-time donation",
-    body: "Support maintenance without a recurring commitment.",
-    label: "Donate · soon",
-    Icon: Star,
   },
 ];
 
 export function SupportSection() {
   return (
-    <section className="border-b border-border">
-      <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-20">
-        <div className="mb-9 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
-          <div>
-            <p className="mb-2 font-mono text-xs uppercase tracking-widest text-accent">
-              support the motion
-            </p>
-            <h2 className="text-2xl font-medium tracking-tight sm:text-3xl">
-              Open source stays open with support.
+    <section className="border-t border-border">
+      <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 sm:py-24">
+        <div className="mb-10 flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
+          <div className="max-w-xl">
+            <p className="eyebrow">Support</p>
+            <h2 className="font-display mt-3 text-3xl font-bold tracking-[-0.03em] sm:text-4xl">
+              Open source stays open with your help.
             </h2>
           </div>
-          <a
-            href="https://github.com"
-            target="_blank"
-            rel="noreferrer"
-            className="flex w-fit items-center gap-2 rounded-lg border border-border bg-surface px-3 py-2 font-mono text-xs text-muted transition-colors hover:border-border-strong hover:text-foreground"
-          >
-            <Code size={15} /> GitHub
-            <span className="h-3 w-px bg-border-strong" />
-            <Star size={13} /> 1.2k
+          <a href={GITHUB_URL} target="_blank" rel="noreferrer" className="btn btn-secondary w-fit">
+            <Code size={16} /> View source
           </a>
         </div>
 
         <div className="grid gap-3 md:grid-cols-3">
-          {supportOptions.map(({ title, body, label, Icon }) => (
-            <article
-              key={title}
-              className="rounded-xl border border-border bg-surface p-5 transition-colors hover:border-border-strong"
-            >
-              <div className="mb-5 flex h-10 w-10 items-center justify-center rounded-lg border border-border bg-background text-accent">
-                <Icon size={20} />
-              </div>
-              <h3 className="font-medium text-foreground">{title}</h3>
-              <p className="mt-2 min-h-10 text-sm leading-5 text-muted">{body}</p>
-              <span className="mt-5 inline-flex rounded-lg border border-border bg-background px-2.5 py-1.5 font-mono text-[10px] uppercase tracking-wider text-muted">
-                {label}
-              </span>
-            </article>
-          ))}
+          {supportOptions.map(({ title, body, label, href, Icon }) => {
+            const content = (
+              <>
+                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-surface-raised text-foreground">
+                  <Icon size={20} strokeWidth={1.75} />
+                </span>
+                <h3 className="mt-6 text-base font-semibold">{title}</h3>
+                <p className="mt-2 text-sm leading-6 text-muted">{body}</p>
+                <span className={`mt-6 inline-flex text-sm font-medium ${href ? "text-accent" : "text-faint"}`}>{label}</span>
+              </>
+            );
+            return href ? (
+              <a key={title} href={href} target="_blank" rel="noreferrer" className="card block p-6 transition-shadow hover:shadow-[var(--shadow)]">
+                {content}
+              </a>
+            ) : (
+              <article key={title} data-moticon-trigger className="card p-6">
+                {content}
+              </article>
+            );
+          })}
         </div>
       </div>
     </section>

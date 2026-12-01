@@ -1,87 +1,77 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
-import { Copy, Check } from "@/moticon";
+import { ArrowRight, Check, Copy } from "@/moticon";
 import { SyntaxCode } from "@/components/SyntaxCode";
 
-const exampleCode = `import { Bell, Book, Droplet } from "moticon";
+const exampleCode = `import { Bell, Download } from "moticon";
 
-export function Actions() {
+export function Toolbar() {
   return (
-    <nav>
-      <Bell size={24} />
-      <Book size={24} />
-      <Droplet color="#3dff9e" />
-    </nav>
+    <>
+      <button>
+        <Bell size={18} /> Notifications
+      </button>
+      <button>
+        <Download size={18} /> Export
+      </button>
+    </>
   );
 }`;
 
 const installCommands = {
-  npm: "npm i moticon",
-  pnpm: "pnpm add moticon",
-  yarn: "yarn add moticon",
-  bun: "bun add moticon",
+  npm: "npm install moticon motion",
+  pnpm: "pnpm add moticon motion",
+  yarn: "yarn add moticon motion",
+  bun: "bun add moticon motion",
 };
 
 type PackageManager = keyof typeof installCommands;
 
 export function ShipIt() {
-  const [copiedCode, setCopiedCode] = useState(false);
-  const [copiedInstall, setCopiedInstall] = useState(false);
+  const [copied, setCopied] = useState<"code" | "install" | null>(null);
   const [manager, setManager] = useState<PackageManager>("npm");
 
   function copy(text: string, flag: "code" | "install") {
-    navigator.clipboard.writeText(text);
-    if (flag === "code") {
-      setCopiedCode(true);
-      setTimeout(() => setCopiedCode(false), 1200);
-    } else {
-      setCopiedInstall(true);
-      setTimeout(() => setCopiedInstall(false), 1200);
-    }
+    navigator.clipboard.writeText(text).catch(() => {});
+    setCopied(flag);
+    setTimeout(() => setCopied(null), 1200);
   }
 
   return (
-    <section className="border-b border-border">
-      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-10 px-4 py-16 sm:px-6 sm:py-20 md:grid-cols-2 md:items-center md:gap-12">
-        <div className="flex flex-col gap-5">
-          <p className="font-mono text-xs uppercase tracking-widest text-accent">
-            03 / ship it
-          </p>
-          <h2 className="text-3xl font-medium tracking-tight sm:text-4xl">
-            One import.
-            <br />
-            The whole system.
+    <section className="border-t border-border">
+      <div className="mx-auto grid max-w-7xl grid-cols-1 gap-12 px-4 py-20 sm:px-6 sm:py-28 lg:grid-cols-[1fr_1.15fr] lg:items-center">
+        <div>
+          <p className="eyebrow">Ship it</p>
+          <h2 className="font-display mt-3 text-3xl font-bold tracking-[-0.03em] sm:text-5xl">
+            Two packages. One import per icon.
           </h2>
-          <p className="max-w-sm text-sm text-muted sm:text-base">
-            Drop-in React components. Typed, tree-shakeable and
-            reduced-motion aware.
+          <p className="mt-4 max-w-md text-base leading-7 text-muted">
+            moticon runs on Motion for React. Install both, import the icons you need and drop them into your
+            buttons. Server components work too.
           </p>
-          <ul className="flex flex-wrap gap-x-6 gap-y-2 font-mono text-xs text-muted">
-            <li className="flex items-center gap-1.5">
-              <Check size={13} className="text-accent" /> TypeScript
-            </li>
-            <li className="flex items-center gap-1.5">
-              <Check size={13} className="text-accent" /> Tree-shakeable
-            </li>
-            <li className="flex items-center gap-1.5">
-              <Check size={13} className="text-accent" /> Accessible
-            </li>
-          </ul>
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Link href="/docs" className="btn btn-primary">
+              Read the docs <ArrowRight size={16} />
+            </Link>
+            <Link href="/playground" className="btn btn-secondary">
+              Open playground
+            </Link>
+          </div>
         </div>
 
-        <div className="code-editor min-w-0 overflow-hidden rounded-xl">
-          <div className="code-editor-toolbar flex flex-wrap items-center justify-between gap-3 px-4 py-3">
-            <div className="flex items-center gap-1">
+        <div className="code-editor min-w-0 overflow-hidden" style={{ boxShadow: "var(--shadow-lg)" }}>
+          <div className="code-editor-toolbar flex flex-wrap items-center justify-between gap-3 px-3 py-2.5">
+            <div className="flex items-center gap-1" role="group" aria-label="Package manager">
               {(Object.keys(installCommands) as PackageManager[]).map((item) => (
                 <button
                   key={item}
                   type="button"
+                  aria-pressed={manager === item}
                   onClick={() => setManager(item)}
-                  className={`rounded-lg px-2.5 py-1.5 font-mono text-[10px] transition-colors ${
-                    manager === item
-                      ? "bg-accent-dim text-accent"
-                      : "text-muted hover:text-foreground"
+                  className={`rounded-lg px-2.5 py-1 text-xs transition-colors ${
+                    manager === item ? "bg-surface text-foreground shadow-[var(--shadow)]" : "text-muted hover:text-foreground"
                   }`}
                 >
                   {item}
@@ -91,35 +81,31 @@ export function ShipIt() {
             <button
               type="button"
               onClick={() => copy(installCommands[manager], "install")}
-              className="flex items-center gap-1.5 font-mono text-xs text-muted transition-colors hover:text-accent"
+              className="flex items-center gap-1.5 text-xs text-muted transition-colors hover:text-foreground"
             >
-              {copiedInstall ? (
-                <Check size={13} strokeWidth={2} />
-              ) : (
-                <Copy size={13} strokeWidth={2} />
-              )}
-              {copiedInstall ? "copied" : "copy install"}
+              {copied === "install" ? <Check size={13} trigger="none" /> : <Copy size={13} />}
+              {copied === "install" ? "Copied" : "Copy"}
             </button>
           </div>
 
-          <div className="flex items-center gap-2 border-b border-[#30363d] bg-[#0d1117] px-5 py-4 font-mono text-sm">
-            <span className="text-accent">$</span>
+          <div className="flex items-center gap-2 border-b border-[var(--editor-border)] px-5 py-4 font-mono text-sm">
+            <span className="syntax-prompt">$</span>
             <span>{installCommands[manager]}</span>
           </div>
 
-          <div className="code-editor-toolbar flex items-center justify-between gap-3 px-4 py-3">
-            <span className="min-w-0 truncate font-mono text-xs text-muted">moticon-example.tsx</span>
+          <div className="flex items-center justify-between gap-3 px-5 pt-4">
+            <span className="truncate font-mono text-xs text-muted">toolbar.tsx</span>
             <button
               type="button"
               onClick={() => copy(exampleCode, "code")}
-              className="flex items-center gap-1.5 font-mono text-xs text-muted transition-colors hover:text-accent"
+              className="flex items-center gap-1.5 text-xs text-muted transition-colors hover:text-foreground"
             >
-              {copiedCode ? <Check size={13} /> : <Copy size={13} />}
-              {copiedCode ? "copied" : "copy code"}
+              {copied === "code" ? <Check size={13} trigger="none" /> : <Copy size={13} />}
+              {copied === "code" ? "Copied" : "Copy"}
             </button>
           </div>
 
-          <pre className="custom-scrollbar max-w-full overflow-x-auto px-4 py-5 font-mono text-xs leading-relaxed sm:px-5 sm:py-6 sm:text-sm">
+          <pre className="custom-scrollbar max-w-full overflow-x-auto px-5 pb-6 pt-3 font-mono text-[13px] leading-relaxed">
             <SyntaxCode code={exampleCode} language="tsx" />
           </pre>
         </div>

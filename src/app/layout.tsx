@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Bricolage_Grotesque, Geist, Geist_Mono } from "next/font/google";
 import { Header } from "@/components/Header";
 import { SearchCommand } from "@/components/SearchCommand";
 import "./globals.css";
@@ -14,6 +14,12 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const display = Bricolage_Grotesque({
+  variable: "--font-display-face",
+  subsets: ["latin"],
+  weight: ["500", "600", "700", "800"],
+});
+
 export const metadata: Metadata = {
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"
@@ -23,7 +29,7 @@ export const metadata: Metadata = {
     template: "%s — moticon",
   },
   description:
-    "328 open-source icons, each with a hand-built physical animation. No generic scale/rotate pulses — real mechanics: swing, drip, unfurl, snap.",
+    "328 open-source icons, each with a hand-built physical animation, and the same set in real 3D. No generic scale/rotate pulses — real mechanics: swing, drip, unfurl, snap.",
   openGraph: {
     title: "moticon — animated icons that move with intent",
     description:
@@ -46,7 +52,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       data-theme="dark"
       suppressHydrationWarning
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} ${display.variable} h-full antialiased`}
     >
       <head>
         <script
@@ -58,12 +64,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col bg-background text-foreground">
         <Header />
         <SearchCommand />
-        <div
-          aria-hidden="true"
-          className="moticon-watermark"
-        >
-          moticon
-        </div>
         {children}
       </body>
     </html>

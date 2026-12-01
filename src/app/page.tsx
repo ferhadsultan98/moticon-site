@@ -1,21 +1,21 @@
 import { Hero } from "@/components/Hero";
-import { ProofSection } from "@/components/ProofSection";
-import { GridPreview } from "@/components/GridPreview";
+import { IconBrowser } from "@/components/IconBrowser";
+import { Showcase } from "@/components/Showcase";
+import { ThreeShowcase } from "@/components/three/ThreeShowcase";
 import { Features } from "@/components/Features";
 import { ShipIt } from "@/components/ShipIt";
-import { Footer } from "@/components/Footer";
-import { PlaygroundPreview } from "@/components/PlaygroundPreview";
-import { IconMarquee } from "@/components/IconMarquee";
 import { SupportSection } from "@/components/SupportSection";
+import { Footer } from "@/components/Footer";
 
 export default function Home() {
   return (
     <>
       <Hero />
-      <IconMarquee />
-      <PlaygroundPreview />
-      <ProofSection />
-      <GridPreview />
+      <section id="icons" className="mx-auto w-full max-w-7xl px-4 pb-20 sm:px-6" aria-label="All icons">
+        <IconBrowser limit={30} />
+      </section>
+      <ThreeShowcase />
+      <Showcase />
       <Features />
       <ShipIt />
       <SupportSection />

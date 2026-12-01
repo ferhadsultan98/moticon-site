@@ -31,7 +31,7 @@ export function ThemeToggle() {
       onClick={toggleTheme}
       aria-label="Toggle color theme"
       title="Toggle color theme"
-      className="relative flex h-9 w-9 items-center justify-center rounded-md border border-border bg-surface text-muted transition-colors hover:border-border-strong hover:text-foreground"
+      className="relative flex h-9 w-9 items-center justify-center rounded-xl text-muted transition-colors hover:bg-surface-raised hover:text-foreground"
     >
       <Sun size={17} strokeWidth={1.75} className="theme-icon-light" />
       <Moon size={17} strokeWidth={1.75} className="theme-icon-dark" />

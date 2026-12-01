@@ -1,163 +1,340 @@
+import type { Metadata } from "next";
+import Link from "next/link";
 import { CodeBlock } from "@/components/CodeBlock";
 import { Footer } from "@/components/Footer";
-import { Bell } from "@/moticon";
-import Link from "next/link";
-import { Breadcrumb } from "@/components/Breadcrumb";
+import { DocsDemo } from "@/components/DocsDemo";
+import { LevelsDemo } from "@/components/LevelsDemo";
+import { ThreeDocsDemo } from "@/components/three/ThreeDocsDemo";
+import { modelViewerSnippet } from "@/components/three/download";
+import { iconMeta } from "@/lib/icons";
 
-const installVariants = `npm install moticon
-pnpm add moticon
-yarn add moticon
-bun add moticon`;
+export const metadata: Metadata = {
+  title: "Docs",
+  description: "Install moticon, use animated icons in React, control when they play and export the 3D set.",
+};
+
+const installVariants = `npm install moticon motion
+pnpm add moticon motion
+yarn add moticon motion
+bun add moticon motion`;
 
 const usageCode = `import { Bell } from "moticon";
 
-export function Notification() {
-  return <Bell size={24} />;
+export function Notifications() {
+  return (
+    <button>
+      <Bell size={20} /> Notifications
+    </button>
+  );
 }`;
 
 const propsCode = `interface MoticonIconProps {
-  size?: number;        // optional — default: 24px
-  color?: string;       // optional — inherits currentColor
-  strokeWidth?: number; // optional — default: 2
-  className?: string;   // optional — your CSS class
+  size?: number | string;             // default: 24
+  color?: string;                     // default: currentColor
+  strokeWidth?: number | string;      // default: 2
+  trigger?: "auto" | "self" | "none"; // default: "auto"
+  animate?: boolean;                  // play while true
+  loop?: boolean;                     // repeat while active
+  speed?: number;                     // 2 = twice as fast, default: 1
+  value?: number;                     // 0..1 on Wifi, Signal, Volume2, Battery, BatteryFull, Gauge
+  playOnView?: boolean | "always";    // play when scrolled into view
+  className?: string;                 // plus any other SVG attribute
 }`;
 
-const stylingCode = `<Bell
-  size={32}
-  color="#3dff9e"
-  strokeWidth={1.75}
-  className="notification-icon"
-/>`;
+const levelsCode = `<Wifi value={signal} />          // 0.4 lights one of three arcs
+<Battery value={charge / 100} />  // fills from the left
+<Gauge value={0.75} />            // turns the needle`;
 
-const accessibleCode = `<button aria-label="Open notifications">
-  <Bell aria-hidden="true" />
-</button>`;
+const viewCode = `// Plays once when 60% of it is on screen
+<Sparkles size={28} playOnView />
 
-const nextCode = `// app/components/notification.tsx
-"use client";
+// Plays every time it comes back into view
+<Rocket size={28} playOnView="always" />`;
 
+const stateCode = `<RefreshCw trigger="none" animate={isSyncing} loop />`;
+
+const refCode = `import { useRef } from "react";
+import { Check, type MoticonHandle } from "moticon";
+
+export function SaveButton({ onSave }: { onSave: () => Promise<void> }) {
+  const check = useRef<MoticonHandle>(null);
+  return (
+    <button
+      onClick={async () => {
+        await onSave();
+        check.current?.start();
+        check.current?.stop();
+      }}
+    >
+      <Check ref={check} trigger="none" /> Save
+    </button>
+  );
+}`;
+
+const stylingCode = `<Bell size={32} color="#0a8a55" strokeWidth={1.75} className="notification-icon" />`;
+
+const nextCode = `// app/page.tsx — a Server Component is fine
 import { Bell } from "moticon";
 
-export function Notification() {
-  return <Bell size={24} />;
+export default function Page() {
+  return (
+    <button>
+      <Bell size={20} /> Notifications
+    </button>
+  );
 }`;
+
+const accessibleCode = `<button aria-label="Open notifications">
+  <Bell />
+</button>`;
+
+// Two parts, the way multi-product docs (Tabler, Lucide) group their menus:
+// the npm package first, then the 3D set, which ships as files.
+const GROUPS = [
+  {
+    id: "react",
+    title: "React icons",
+    sections: [
+      { id: "install", label: "Install" },
+      { id: "usage", label: "Usage" },
+      { id: "props", label: "Props" },
+      { id: "triggers", label: "When icons play" },
+      { id: "from-code", label: "Playing from code" },
+      { id: "levels", label: "Showing a level" },
+      { id: "on-view", label: "Playing on scroll" },
+      { id: "styling", label: "Styling" },
+      { id: "nextjs", label: "Next.js" },
+      { id: "accessibility", label: "Accessibility" },
+      { id: "reduced-motion", label: "Reduced motion" },
+    ],
+  },
+  {
+    id: "3d",
+    title: "3D icons",
+    sections: [
+      { id: "3d-overview", label: "Overview" },
+      { id: "3d-downloads", label: "Downloads" },
+      { id: "3d-web", label: "On a web page" },
+    ],
+  },
+];
 
 export default function DocsPage() {
   return (
     <>
-      <main className="mx-auto w-full min-w-0 max-w-6xl px-4 pb-12 pt-16 sm:px-6 sm:pb-16 sm:pt-20">
-        <div className="w-full max-w-3xl">
-          <Breadcrumb
-            items={[{ label: "Home", href: "/" }, { label: "Docs" }]}
-          />
-          <p className="mb-2 font-mono text-xs uppercase tracking-widest text-accent">
-            documentation
-          </p>
-          <h1 className="mb-4 text-3xl font-medium tracking-tight md:text-4xl">
-            Get started with moticon
-          </h1>
-          <p className="mb-12 max-w-xl text-base text-muted">
-            328 animated React icons, each modeling a real physical mechanic.
-            Zero config, fully typed, tree-shakeable.
+      <div className="mx-auto grid w-full max-w-7xl gap-12 px-4 pb-20 pt-12 sm:px-6 sm:pt-16 lg:grid-cols-[200px_minmax(0,1fr)]">
+        <aside className="hidden lg:block">
+          <nav className="sticky top-24 space-y-7 text-sm" aria-label="On this page">
+            {GROUPS.map((group) => (
+              <div key={group.id}>
+                <a
+                  href={`#${group.id}`}
+                  className="mb-2 block px-2 text-xs font-semibold uppercase tracking-[0.08em] text-faint transition-colors hover:text-foreground"
+                >
+                  {group.title}
+                </a>
+                <div className="space-y-0.5 border-l border-border">
+                  {group.sections.map((section) => (
+                    <a
+                      key={section.id}
+                      href={`#${section.id}`}
+                      className="-ml-px block border-l border-transparent py-1.5 pl-4 text-muted transition-colors hover:border-foreground hover:text-foreground"
+                    >
+                      {section.label}
+                    </a>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </nav>
+        </aside>
+
+        <main className="min-w-0 max-w-3xl">
+          <p className="eyebrow">Documentation</p>
+          <h1 className="font-display mt-3 text-4xl font-bold tracking-[-0.035em] sm:text-5xl">Get started with moticon</h1>
+          <p className="mt-4 text-lg leading-8 text-muted">
+            moticon comes in two parts: animated React icons you install from npm, and the same icons as 3D shapes you download
+            as files.
           </p>
 
-        <section className="mb-14">
-          <h2 className="mb-4 font-mono text-sm uppercase tracking-wider text-foreground">
-            01 · Install
-          </h2>
-          <CodeBlock code={installVariants} lang="bash" />
-        </section>
-
-        <section className="mb-14">
-          <h2 className="mb-4 font-mono text-sm uppercase tracking-wider text-foreground">
-            02 · Usage
-          </h2>
-          <p className="mb-4 text-sm text-muted">
-            Import any icon by name and drop it in — animation triggers
-            automatically on hover or tap depending on the icon.
-          </p>
-          <CodeBlock code={usageCode} />
-          <div className="mt-4 flex h-24 items-center justify-center rounded-lg border border-border bg-background">
-            <Bell size={32} strokeWidth={1.75} className="text-accent" />
+          <div className="mt-8 grid gap-3 sm:grid-cols-2">
+            <a href="#react" className="card group block p-5 transition-shadow hover:shadow-[var(--shadow)]">
+              <p className="text-xs font-semibold uppercase tracking-[0.08em] text-faint">Part 1</p>
+              <p className="mt-2 text-base font-semibold text-foreground">React icons</p>
+              <p className="mt-1 text-sm leading-6 text-muted">An npm package. Typed components that play from the button they sit in.</p>
+            </a>
+            <a href="#3d" className="card group block p-5 transition-shadow hover:shadow-[var(--shadow)]">
+              <p className="text-xs font-semibold uppercase tracking-[0.08em] text-faint">Part 2</p>
+              <p className="mt-2 text-base font-semibold text-foreground">3D icons</p>
+              <p className="mt-1 text-sm leading-6 text-muted">Glossy 3D versions of every icon, as transparent PNGs and GLB models.</p>
+            </a>
           </div>
-        </section>
 
-        <section className="mb-14">
-          <h2 className="mb-4 font-mono text-sm uppercase tracking-wider text-foreground">
-            03 · Props
-          </h2>
-          <p className="mb-4 text-sm text-muted">
-            Every icon accepts the same typed prop shape. In TypeScript, the
-            question mark means that prop is optional—you can omit it and use
-            the documented default.
-          </p>
-          <CodeBlock code={propsCode} lang="ts" />
-        </section>
+          <PartHeader id="react" part="Part 1" title="React icons">
+            Built on Motion. Fully typed, one module per icon, and they play from the button they sit in.
+          </PartHeader>
 
-        <section className="mb-14">
-          <h2 className="mb-4 font-mono text-sm uppercase tracking-wider text-foreground">
-            04 · Styling
-          </h2>
-          <p className="mb-4 text-sm leading-6 text-muted">
-            Icons inherit the current text color by default. Override size,
-            color and stroke directly or with a class name.
-          </p>
-          <CodeBlock code={stylingCode} />
-        </section>
+          <Section id="install" title="Install">
+            <p>moticon needs Motion for React next to it.</p>
+            <CodeBlock code={installVariants} lang="bash" />
+          </Section>
 
-        <section className="mb-14">
-          <h2 className="mb-4 font-mono text-sm uppercase tracking-wider text-foreground">
-            05 · Next.js
-          </h2>
-          <p className="mb-4 text-sm leading-6 text-muted">
-            Animated icons are interactive Client Components. Add the client
-            boundary to the component that imports them.
-          </p>
-          <CodeBlock code={nextCode} />
-        </section>
+          <Section id="usage" title="Usage">
+            <p>
+              Import any icon by name and drop it in. It plays when someone hovers, focuses or taps the button or link it sits in,
+              or the icon itself when there is none.
+            </p>
+            <CodeBlock code={usageCode} />
+            <DocsDemo />
+          </Section>
 
-        <section className="mb-14">
-          <h2 className="mb-4 font-mono text-sm uppercase tracking-wider text-foreground">
-            06 · Accessibility
-          </h2>
-          <p className="mb-4 text-sm leading-6 text-muted">
-            Label the interactive control, not the decorative icon inside it.
-            Tap icons remain keyboard-operable when placed inside a button.
-          </p>
-          <CodeBlock code={accessibleCode} />
-        </section>
+          <Section id="props" title="Props">
+            <p>Every icon takes the same props. All of them are optional.</p>
+            <CodeBlock code={propsCode} lang="ts" />
+          </Section>
 
-        <section className="mb-14">
-          <h2 className="mb-4 font-mono text-sm uppercase tracking-wider text-foreground">
-            07 · Reduced motion
-          </h2>
-          <p className="text-sm text-muted">
-            Icons respect{" "}
-            <code className="rounded bg-surface px-1.5 py-0.5 font-mono text-xs">
-              prefers-reduced-motion
-            </code>{" "}
-            automatically — no extra configuration needed. Users who disable
-            motion in their OS settings see the static icon only.
-          </p>
-        </section>
+          <Section id="triggers" title="When icons play">
+            <p>
+              With the default <Code>trigger=&quot;auto&quot;</Code>, an icon listens to the nearest link, button, label, summary,
+              element with a button-like role, or any element you mark with <Code>data-moticon-trigger</Code>.
+            </p>
+            <p>
+              Most icons play once and land back at rest, even if the pointer leaves halfway. Arrows, chevrons and toggles lean
+              into a pose while hovered and settle back after. Use <Code>trigger=&quot;self&quot;</Code> to listen to the icon only,
+              or <Code>trigger=&quot;none&quot;</Code> to drive it from your own state:
+            </p>
+            <CodeBlock code={stateCode} />
+          </Section>
 
-        <section className="rounded-xl border border-border bg-surface p-6">
-          <h2 className="font-mono text-sm uppercase tracking-wider text-foreground">
-            Need a live example?
-          </h2>
-          <p className="mt-3 text-sm leading-6 text-muted">
-            Use the playground to test every prop and copy the generated code.
-          </p>
-          <Link
-            href="/playground"
-            className="mt-5 inline-flex font-mono text-xs text-accent hover:underline"
-          >
-            Open playground →
-          </Link>
-        </section>
-        </div>
-      </main>
+          <Section id="from-code" title="Playing from code">
+            <p>
+              A ref gives you <Code>start()</Code> and <Code>stop()</Code>. <Code>stop()</Code> lets a one-shot motion finish and
+              settles a pose back to rest.
+            </p>
+            <CodeBlock code={refCode} />
+          </Section>
+
+          <Section id="levels" title="Showing a level">
+            <p>
+              Six icons can show a value from 0 to 1, the way a phone shows signal and battery: Wifi and Signal light up
+              their bars, Volume2 its waves, BatteryFull its cells, Battery fills and Gauge turns its needle. Unlit parts dim,
+              and changes glide into place. Drag the slider.
+            </p>
+            <LevelsDemo />
+            <CodeBlock code={levelsCode} />
+          </Section>
+
+          <Section id="on-view" title="Playing on scroll">
+            <p>
+              <Code>playOnView</Code> plays an icon once when it scrolls into view, which suits feature lists and empty
+              states. Use <Code>playOnView=&quot;always&quot;</Code> to play it every time it comes back.
+            </p>
+            <CodeBlock code={viewCode} />
+          </Section>
+
+          <Section id="styling" title="Styling">
+            <p>Icons inherit the current text color. Set size, color and stroke directly or with a class.</p>
+            <CodeBlock code={stylingCode} />
+          </Section>
+
+          <Section id="nextjs" title="Next.js">
+            <p>The package ships with a &ldquo;use client&rdquo; directive, so you can import icons straight into App Router Server Components.</p>
+            <CodeBlock code={nextCode} />
+          </Section>
+
+          <Section id="accessibility" title="Accessibility">
+            <p>
+              Label the control, not the icon inside it. Icons are hidden from screen readers unless you give them an{" "}
+              <Code>aria-label</Code>, and they play when keyboard focus reaches the button around them.
+            </p>
+            <CodeBlock code={accessibleCode} />
+          </Section>
+
+          <Section id="reduced-motion" title="Reduced motion">
+            <p>
+              Icons respect <Code>prefers-reduced-motion</Code> automatically. People who turn motion off in their system settings
+              see the still icon.
+            </p>
+          </Section>
+
+          <PartHeader id="3d" part="Part 2" title="3D icons">
+            Every icon again, as a glossy, lit 3D shape with the same motion. The 3D set ships as files you download from this
+            site, not through npm.
+          </PartHeader>
+
+          <Section id="3d-overview" title="Overview">
+            <p>
+              Each 3D icon keeps its motion and turns toward the pointer while it is hovered. Hover one below, or click it to open
+              its page. All {iconMeta.length} are on the <Link href="/3d" className="text-foreground underline underline-offset-4">3D page</Link>.
+            </p>
+            <ThreeDocsDemo />
+          </Section>
+
+          <Section id="3d-downloads" title="Downloads">
+            <p>
+              Open any icon on the 3D page, or switch the playground to 3D, pick a color, then download it in either format:
+            </p>
+            <ul className="space-y-2">
+              <li className="flex gap-3">
+                <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
+                <span>
+                  <span className="font-semibold text-foreground">PNG</span>: a transparent 1024&nbsp;px render at rest, for
+                  slides, posts and design files.
+                </span>
+              </li>
+              <li className="flex gap-3">
+                <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
+                <span>
+                  <span className="font-semibold text-foreground">GLB</span>: the 3D model in your colors with its glossy
+                  materials, about one unit tall. It opens in Blender, Spline or any glTF viewer.
+                </span>
+              </li>
+            </ul>
+          </Section>
+
+          <Section id="3d-web" title="On a web page">
+            <p>
+              Google&rsquo;s model-viewer shows a GLB on any web page, with the PNG as its poster while the model loads. Put both
+              files next to your page:
+            </p>
+            <CodeBlock code={modelViewerSnippet("Bell")} lang="html" />
+          </Section>
+
+          <div className="card mt-14 flex flex-col items-start justify-between gap-4 p-6 sm:flex-row sm:items-center">
+            <div>
+              <p className="font-semibold">Want to try before you install?</p>
+              <p className="mt-1 text-sm text-muted">Tune size, stroke, color and speed, flat or in 3D, then copy the code.</p>
+            </div>
+            <Link href="/playground" className="btn btn-primary">
+              Open playground
+            </Link>
+          </div>
+        </main>
+      </div>
       <Footer />
     </>
   );
+}
+
+function Section({ id, title, children }: { id: string; title: string; children: React.ReactNode }) {
+  return (
+    <section id={id} className="mt-14 scroll-mt-24 space-y-4 text-[15px] leading-7 text-muted">
+      <h2 className="font-display text-2xl font-bold tracking-[-0.02em] text-foreground">{title}</h2>
+      {children}
+    </section>
+  );
+}
+
+function PartHeader({ id, part, title, children }: { id: string; part: string; title: string; children: React.ReactNode }) {
+  return (
+    <div id={id} className="mt-16 scroll-mt-24 border-t border-border pt-10">
+      <p className="eyebrow">{part}</p>
+      <h2 className="font-display mt-2 text-3xl font-bold tracking-[-0.03em] text-foreground sm:text-4xl">{title}</h2>
+      <p className="mt-3 text-base leading-7 text-muted">{children}</p>
+    </div>
+  );
+}
+
+function Code({ children }: { children: React.ReactNode }) {
+  return <code className="rounded-md bg-surface-raised px-1.5 py-0.5 font-mono text-[13px] text-foreground">{children}</code>;
 }

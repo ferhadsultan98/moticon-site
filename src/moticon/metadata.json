@@ -1,0 +1,6514 @@
+[
+  {
+    "name": "Accessibility",
+    "trigger": "hover",
+    "mechanic": "roll",
+    "duration": 1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "People & Body",
+    "tags": [
+      "accessibility",
+      "roll",
+      "people",
+      "body"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Activity",
+    "trigger": "hover",
+    "mechanic": "trace",
+    "duration": 0.9,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Charts & Data",
+    "tags": [
+      "activity",
+      "pulse",
+      "charts",
+      "data"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "AlarmClock",
+    "trigger": "hover",
+    "mechanic": "ring",
+    "duration": 1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Time & Calendar",
+    "tags": [
+      "alarm-clock",
+      "ring",
+      "time",
+      "calendar"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "AlertCircle",
+    "trigger": "hover",
+    "mechanic": "alert",
+    "duration": 0.75,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Status & Alerts",
+    "tags": [
+      "alert-circle",
+      "alert",
+      "status",
+      "alerts"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "AlertTriangle",
+    "trigger": "hover",
+    "mechanic": "alert",
+    "duration": 0.85,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Status & Alerts",
+    "tags": [
+      "alert-triangle",
+      "shake",
+      "status",
+      "alerts"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Anchor",
+    "trigger": "hover",
+    "mechanic": "sway",
+    "duration": 0.95,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "anchor",
+      "sway",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Antenna",
+    "trigger": "hover",
+    "mechanic": "signal",
+    "duration": 0.71,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Communication",
+    "tags": [
+      "antenna",
+      "receive",
+      "communication"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Apple",
+    "trigger": "hover",
+    "mechanic": "sway",
+    "duration": 0.95,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Food & Drink",
+    "tags": [
+      "apple",
+      "bite",
+      "food",
+      "drink"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "ArrowLeft",
+    "trigger": "hover",
+    "mechanic": "point",
+    "duration": 0.35,
+    "ease": "cubic-bezier(0.42, 1.67, 0.21, 0.9)",
+    "stiffness": null,
+    "category": "Arrows & Navigation",
+    "tags": [
+      "arrow-left",
+      "slide",
+      "arrows",
+      "navigation"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "ArrowRight",
+    "trigger": "hover",
+    "mechanic": "point",
+    "duration": 0.35,
+    "ease": "cubic-bezier(0.42, 1.67, 0.21, 0.9)",
+    "stiffness": null,
+    "category": "Arrows & Navigation",
+    "tags": [
+      "arrow-right",
+      "slide",
+      "arrows",
+      "navigation"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "ArrowUp",
+    "trigger": "hover",
+    "mechanic": "point",
+    "duration": 0.35,
+    "ease": "cubic-bezier(0.42, 1.67, 0.21, 0.9)",
+    "stiffness": null,
+    "category": "Arrows & Navigation",
+    "tags": [
+      "arrow-up",
+      "slide",
+      "arrows",
+      "navigation"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Atom",
+    "trigger": "hover",
+    "mechanic": "orbit",
+    "duration": 1.1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Health & Science",
+    "tags": [
+      "atom",
+      "orbit",
+      "health",
+      "science"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Award",
+    "trigger": "hover",
+    "mechanic": "flip",
+    "duration": 0.85,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "award",
+      "swing",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Baby",
+    "trigger": "hover",
+    "mechanic": "giggle",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "People & Body",
+    "tags": [
+      "baby",
+      "coo",
+      "people",
+      "body"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Backpack",
+    "trigger": "hover",
+    "mechanic": "hop",
+    "duration": 0.75,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "backpack",
+      "strap",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "BadgeCheck",
+    "trigger": "hover",
+    "mechanic": "verify",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Security & Access",
+    "tags": [
+      "badge-check",
+      "verify",
+      "security",
+      "access"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Bandage",
+    "trigger": "hover",
+    "mechanic": "stretch",
+    "duration": 0.73,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Health & Science",
+    "tags": [
+      "bandage",
+      "peel",
+      "health",
+      "science"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Banknote",
+    "trigger": "hover",
+    "mechanic": "flip",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Commerce & Finance",
+    "tags": [
+      "banknote",
+      "count",
+      "commerce",
+      "finance"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "BarChart",
+    "trigger": "hover",
+    "mechanic": "grow",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Charts & Data",
+    "tags": [
+      "bar-chart",
+      "grow",
+      "charts",
+      "data"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "BarChart2",
+    "trigger": "hover",
+    "mechanic": "grow",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Charts & Data",
+    "tags": [
+      "bar-chart2",
+      "compare",
+      "charts",
+      "data"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Battery",
+    "trigger": "hover",
+    "mechanic": "charge",
+    "duration": 0.35,
+    "ease": "cubic-bezier(0.42, 1.67, 0.21, 0.9)",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "battery",
+      "charge",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "BatteryCharging",
+    "trigger": "hover",
+    "mechanic": "charge",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "battery-charging",
+      "charge",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "BatteryFull",
+    "trigger": "hover",
+    "mechanic": "charge",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "battery-full",
+      "charge",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "BatteryLow",
+    "trigger": "hover",
+    "mechanic": "low",
+    "duration": 0.9,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "battery-low",
+      "warn",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Beaker",
+    "trigger": "hover",
+    "mechanic": "slosh",
+    "duration": 0.75,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Health & Science",
+    "tags": [
+      "beaker",
+      "bubble",
+      "health",
+      "science"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Beef",
+    "trigger": "hover",
+    "mechanic": "wobble",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Food & Drink",
+    "tags": [
+      "beef",
+      "sizzle",
+      "food",
+      "drink"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Bell",
+    "trigger": "hover",
+    "mechanic": "ring",
+    "duration": 0.95,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Communication",
+    "tags": [
+      "bell",
+      "ring",
+      "communication"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "BellOff",
+    "trigger": "hover",
+    "mechanic": "ring",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Communication",
+    "tags": [
+      "bell-off",
+      "silence",
+      "communication"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "BellPlus",
+    "trigger": "hover",
+    "mechanic": "ring",
+    "duration": 0.95,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Communication",
+    "tags": [
+      "bell-plus",
+      "add",
+      "communication"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "BellRing",
+    "trigger": "hover",
+    "mechanic": "ring",
+    "duration": 0.95,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Communication",
+    "tags": [
+      "bell-ring",
+      "ring",
+      "communication"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Binoculars",
+    "trigger": "hover",
+    "mechanic": "scan",
+    "duration": 1.1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Health & Science",
+    "tags": [
+      "binoculars",
+      "focus",
+      "health",
+      "science"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Bird",
+    "trigger": "hover",
+    "mechanic": "flap",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Animals",
+    "tags": [
+      "bird",
+      "flap",
+      "animals"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Bitcoin",
+    "trigger": "hover",
+    "mechanic": "flip",
+    "duration": 0.85,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Commerce & Finance",
+    "tags": [
+      "bitcoin",
+      "mine",
+      "commerce",
+      "finance"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Bluetooth",
+    "trigger": "hover",
+    "mechanic": "pair",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "bluetooth",
+      "pair",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Book",
+    "trigger": "hover",
+    "mechanic": "lift",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Files & Documents",
+    "tags": [
+      "book",
+      "flip",
+      "files",
+      "documents"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Bookmark",
+    "trigger": "hover",
+    "mechanic": "stretch",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Status & Alerts",
+    "tags": [
+      "bookmark",
+      "save",
+      "status",
+      "alerts"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Box",
+    "trigger": "hover",
+    "mechanic": "hop",
+    "duration": 0.75,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Commerce & Finance",
+    "tags": [
+      "box",
+      "open",
+      "commerce",
+      "finance"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Brain",
+    "trigger": "hover",
+    "mechanic": "think",
+    "duration": 0.85,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Health & Science",
+    "tags": [
+      "brain",
+      "think",
+      "health",
+      "science"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Briefcase",
+    "trigger": "hover",
+    "mechanic": "carry",
+    "duration": 0.95,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "briefcase",
+      "unlatch",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Bug",
+    "trigger": "hover",
+    "mechanic": "crawl",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Animals",
+    "tags": [
+      "bug",
+      "scurry",
+      "animals"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Building",
+    "trigger": "hover",
+    "mechanic": "lights",
+    "duration": 0.75,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "building",
+      "light",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Cable",
+    "trigger": "hover",
+    "mechanic": "connect",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "cable",
+      "plug",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Cake",
+    "trigger": "hover",
+    "mechanic": "flicker",
+    "duration": 0.76,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Food & Drink",
+    "tags": [
+      "cake",
+      "glow",
+      "food",
+      "drink"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Calendar",
+    "trigger": "hover",
+    "mechanic": "flip",
+    "duration": 0.58,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Time & Calendar",
+    "tags": [
+      "calendar",
+      "flip",
+      "time"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "CalendarCheck",
+    "trigger": "hover",
+    "mechanic": "check",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Time & Calendar",
+    "tags": [
+      "calendar-check",
+      "confirm",
+      "time",
+      "calendar"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "CalendarClock",
+    "trigger": "hover",
+    "mechanic": "tick",
+    "duration": 1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Time & Calendar",
+    "tags": [
+      "calendar-clock",
+      "tick",
+      "time",
+      "calendar"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "CalendarPlus",
+    "trigger": "hover",
+    "mechanic": "add",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Time & Calendar",
+    "tags": [
+      "calendar-plus",
+      "add",
+      "time",
+      "calendar"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "CalendarX",
+    "trigger": "hover",
+    "mechanic": "cross",
+    "duration": 0.45,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Time & Calendar",
+    "tags": [
+      "calendar-x",
+      "cancel",
+      "time",
+      "calendar"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Camera",
+    "trigger": "hover",
+    "mechanic": "shutter",
+    "duration": 0.45,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Media & Entertainment",
+    "tags": [
+      "camera",
+      "shoot",
+      "media",
+      "entertainment"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Carrot",
+    "trigger": "hover",
+    "mechanic": "sway",
+    "duration": 0.95,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Food & Drink",
+    "tags": [
+      "carrot",
+      "wiggle",
+      "food",
+      "drink"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Cat",
+    "trigger": "hover",
+    "mechanic": "tilt",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Animals",
+    "tags": [
+      "cat",
+      "blink",
+      "animals"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Check",
+    "trigger": "hover",
+    "mechanic": "tick",
+    "duration": 0.5,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "check",
+      "draw",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "CheckCircle",
+    "trigger": "hover",
+    "mechanic": "verify",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Status & Alerts",
+    "tags": [
+      "check-circle",
+      "confirm",
+      "status",
+      "alerts"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "ChefHat",
+    "trigger": "hover",
+    "mechanic": "puff",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Food & Drink",
+    "tags": [
+      "chef-hat",
+      "puff",
+      "food",
+      "drink"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Cherry",
+    "trigger": "hover",
+    "mechanic": "dangle",
+    "duration": 0.95,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Food & Drink",
+    "tags": [
+      "cherry",
+      "bounce",
+      "food",
+      "drink"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "ChevronDown",
+    "trigger": "hover",
+    "mechanic": "point",
+    "duration": 0.35,
+    "ease": "cubic-bezier(0.42, 1.67, 0.21, 0.9)",
+    "stiffness": null,
+    "category": "Arrows & Navigation",
+    "tags": [
+      "chevron-down",
+      "drop",
+      "arrows",
+      "navigation"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "ChevronUp",
+    "trigger": "hover",
+    "mechanic": "point",
+    "duration": 0.35,
+    "ease": "cubic-bezier(0.42, 1.67, 0.21, 0.9)",
+    "stiffness": null,
+    "category": "Arrows & Navigation",
+    "tags": [
+      "chevron-up",
+      "rise",
+      "arrows",
+      "navigation"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Citrus",
+    "trigger": "hover",
+    "mechanic": "spin",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Food & Drink",
+    "tags": [
+      "citrus",
+      "zest",
+      "food",
+      "drink"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Clipboard",
+    "trigger": "hover",
+    "mechanic": "clip",
+    "duration": 0.5,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Files & Documents",
+    "tags": [
+      "clipboard",
+      "clip",
+      "files",
+      "documents"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "ClipboardCheck",
+    "trigger": "hover",
+    "mechanic": "check",
+    "duration": 0.55,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Files & Documents",
+    "tags": [
+      "clipboard-check",
+      "check",
+      "files",
+      "documents"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "ClipboardCopy",
+    "trigger": "hover",
+    "mechanic": "copy",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Files & Documents",
+    "tags": [
+      "clipboard-copy",
+      "paste",
+      "files",
+      "documents"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "ClipboardList",
+    "trigger": "hover",
+    "mechanic": "list",
+    "duration": 0.55,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Files & Documents",
+    "tags": [
+      "clipboard-list",
+      "fill",
+      "files",
+      "documents"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Clock",
+    "trigger": "hover",
+    "mechanic": "tick",
+    "duration": 1.1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Time & Calendar",
+    "tags": [
+      "clock",
+      "tick",
+      "time",
+      "calendar"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Cloud",
+    "trigger": "hover",
+    "mechanic": "drift",
+    "duration": 1.2,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "cloud",
+      "drift",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "CloudDrizzle",
+    "trigger": "hover",
+    "mechanic": "drizzle",
+    "duration": 1.2,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "cloud-drizzle",
+      "drizzle",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "CloudFog",
+    "trigger": "hover",
+    "mechanic": "drift",
+    "duration": 1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "cloud-fog",
+      "roll",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "CloudLightning",
+    "trigger": "hover",
+    "mechanic": "flash",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "cloud-lightning",
+      "strike",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "CloudRain",
+    "trigger": "hover",
+    "mechanic": "rain",
+    "duration": 1.09,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "cloud-rain",
+      "drip",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "CloudSnow",
+    "trigger": "hover",
+    "mechanic": "snow",
+    "duration": 1.5,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "cloud-snow",
+      "drift",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Cloudy",
+    "trigger": "hover",
+    "mechanic": "drift",
+    "duration": 1.1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "cloudy",
+      "drift",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Clover",
+    "trigger": "hover",
+    "mechanic": "spin",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "clover",
+      "wave",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Code",
+    "trigger": "hover",
+    "mechanic": "open",
+    "duration": 0.35,
+    "ease": "cubic-bezier(0.42, 1.67, 0.21, 0.9)",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "code",
+      "apart",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Coffee",
+    "trigger": "hover",
+    "mechanic": "steam",
+    "duration": 1.09,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Food & Drink",
+    "tags": [
+      "coffee",
+      "steam",
+      "food",
+      "drink"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Coins",
+    "trigger": "hover",
+    "mechanic": "toss",
+    "duration": 0.75,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Commerce & Finance",
+    "tags": [
+      "coins",
+      "jingle",
+      "commerce",
+      "finance"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Command",
+    "trigger": "hover",
+    "mechanic": "turn",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "command",
+      "press",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Compass",
+    "trigger": "hover",
+    "mechanic": "seek",
+    "duration": 1.1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Arrows & Navigation",
+    "tags": [
+      "compass",
+      "find",
+      "arrows",
+      "navigation"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Cookie",
+    "trigger": "hover",
+    "mechanic": "wobble",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Food & Drink",
+    "tags": [
+      "cookie",
+      "crunch",
+      "food",
+      "drink"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Copy",
+    "trigger": "hover",
+    "mechanic": "stack",
+    "duration": 0.35,
+    "ease": "cubic-bezier(0.42, 1.67, 0.21, 0.9)",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "copy",
+      "stack",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "CornerDownRight",
+    "trigger": "hover",
+    "mechanic": "point",
+    "duration": 0.35,
+    "ease": "cubic-bezier(0.42, 1.67, 0.21, 0.9)",
+    "stiffness": null,
+    "category": "Arrows & Navigation",
+    "tags": [
+      "corner-down-right",
+      "trace",
+      "arrows",
+      "navigation"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Cpu",
+    "trigger": "hover",
+    "mechanic": "power",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "cpu",
+      "process",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "CreditCard",
+    "trigger": "hover",
+    "mechanic": "swipe",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Commerce & Finance",
+    "tags": [
+      "credit-card",
+      "tap",
+      "commerce",
+      "finance"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Croissant",
+    "trigger": "hover",
+    "mechanic": "wobble",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Food & Drink",
+    "tags": [
+      "croissant",
+      "crumble",
+      "food",
+      "drink"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Crop",
+    "trigger": "hover",
+    "mechanic": "crop",
+    "duration": 0.35,
+    "ease": "cubic-bezier(0.42, 1.67, 0.21, 0.9)",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "crop",
+      "frame",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Cross",
+    "trigger": "hover",
+    "mechanic": "pulse",
+    "duration": 0.85,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Health & Science",
+    "tags": [
+      "cross",
+      "press",
+      "health",
+      "science"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Crosshair",
+    "trigger": "hover",
+    "mechanic": "lock",
+    "duration": 0.35,
+    "ease": "cubic-bezier(0.42, 1.67, 0.21, 0.9)",
+    "stiffness": null,
+    "category": "Arrows & Navigation",
+    "tags": [
+      "crosshair",
+      "focus",
+      "arrows",
+      "navigation"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Database",
+    "trigger": "hover",
+    "mechanic": "stack",
+    "duration": 0.58,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "database",
+      "sync",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Dice5",
+    "trigger": "hover",
+    "mechanic": "roll",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Media & Entertainment",
+    "tags": [
+      "dice5",
+      "roll",
+      "media",
+      "entertainment"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Dna",
+    "trigger": "hover",
+    "mechanic": "twist",
+    "duration": 1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Health & Science",
+    "tags": [
+      "dna",
+      "twist",
+      "health",
+      "science"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Dog",
+    "trigger": "hover",
+    "mechanic": "ears",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Animals",
+    "tags": [
+      "dog",
+      "perk",
+      "animals"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "DollarSign",
+    "trigger": "hover",
+    "mechanic": "flip",
+    "duration": 0.85,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Commerce & Finance",
+    "tags": [
+      "dollar-sign",
+      "cash",
+      "commerce",
+      "finance"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "DoorClosed",
+    "trigger": "hover",
+    "mechanic": "knock",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Security & Access",
+    "tags": [
+      "door-closed",
+      "knock",
+      "security",
+      "access"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "DoorOpen",
+    "trigger": "hover",
+    "mechanic": "swing",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Security & Access",
+    "tags": [
+      "door-open",
+      "swing",
+      "security",
+      "access"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Download",
+    "trigger": "hover",
+    "mechanic": "drop",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "download",
+      "bounce",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Droplet",
+    "trigger": "hover",
+    "mechanic": "drip",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "droplet",
+      "drip",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Egg",
+    "trigger": "hover",
+    "mechanic": "wobble",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Food & Drink",
+    "tags": [
+      "egg",
+      "wobble",
+      "food",
+      "drink"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "EggFried",
+    "trigger": "hover",
+    "mechanic": "wobble",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Food & Drink",
+    "tags": [
+      "egg-fried",
+      "sizzle",
+      "food",
+      "drink"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Euro",
+    "trigger": "hover",
+    "mechanic": "slide",
+    "duration": 0.58,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Commerce & Finance",
+    "tags": [
+      "euro",
+      "cash",
+      "commerce",
+      "finance"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Expand",
+    "trigger": "hover",
+    "mechanic": "expand",
+    "duration": 0.35,
+    "ease": "cubic-bezier(0.42, 1.67, 0.21, 0.9)",
+    "stiffness": null,
+    "category": "Arrows & Navigation",
+    "tags": [
+      "expand",
+      "grow",
+      "arrows",
+      "navigation"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Eye",
+    "trigger": "hover",
+    "mechanic": "blink",
+    "duration": 0.4,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Status & Alerts",
+    "tags": [
+      "eye",
+      "blink",
+      "status",
+      "alerts"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "EyeOff",
+    "trigger": "hover",
+    "mechanic": "blink",
+    "duration": 0.55,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Status & Alerts",
+    "tags": [
+      "eye-off",
+      "close",
+      "status",
+      "alerts"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Fan",
+    "trigger": "hover",
+    "mechanic": "spin",
+    "duration": 1.2,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "fan",
+      "spin",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Feather",
+    "trigger": "hover",
+    "mechanic": "float",
+    "duration": 1.1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "feather",
+      "drift",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "File",
+    "trigger": "hover",
+    "mechanic": "lift",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Files & Documents",
+    "tags": [
+      "file",
+      "fold",
+      "files",
+      "documents"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "FileMinus",
+    "trigger": "hover",
+    "mechanic": "minus",
+    "duration": 0.5,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Files & Documents",
+    "tags": [
+      "file-minus",
+      "remove",
+      "files",
+      "documents"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "FilePlus",
+    "trigger": "hover",
+    "mechanic": "add",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Files & Documents",
+    "tags": [
+      "file-plus",
+      "add",
+      "files",
+      "documents"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "FileText",
+    "trigger": "hover",
+    "mechanic": "write",
+    "duration": 0.59,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Files & Documents",
+    "tags": [
+      "file-text",
+      "read",
+      "files",
+      "documents"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Filter",
+    "trigger": "hover",
+    "mechanic": "sift",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "filter",
+      "sift",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Fingerprint",
+    "trigger": "hover",
+    "mechanic": "scan",
+    "duration": 0.5,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "fingerprint",
+      "scan",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Fish",
+    "trigger": "hover",
+    "mechanic": "swim",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Animals",
+    "tags": [
+      "fish",
+      "swim",
+      "animals"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "FishSymbol",
+    "trigger": "hover",
+    "mechanic": "swim",
+    "duration": 0.9,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Animals",
+    "tags": [
+      "fish-symbol",
+      "swim",
+      "animals"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Flag",
+    "trigger": "hover",
+    "mechanic": "wave",
+    "duration": 0.9,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Status & Alerts",
+    "tags": [
+      "flag",
+      "wave",
+      "status",
+      "alerts"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "FlagOff",
+    "trigger": "hover",
+    "mechanic": "wave",
+    "duration": 0.9,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Status & Alerts",
+    "tags": [
+      "flag-off",
+      "fall",
+      "status",
+      "alerts"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Flame",
+    "trigger": "hover",
+    "mechanic": "flicker",
+    "duration": 1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "flame",
+      "flicker",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "FlameKindling",
+    "trigger": "hover",
+    "mechanic": "flicker",
+    "duration": 1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "flame-kindling",
+      "flicker",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Flashlight",
+    "trigger": "hover",
+    "mechanic": "shine",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "flashlight",
+      "click",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "FlaskConical",
+    "trigger": "hover",
+    "mechanic": "slosh",
+    "duration": 0.75,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Health & Science",
+    "tags": [
+      "flask-conical",
+      "swirl",
+      "health",
+      "science"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Flower",
+    "trigger": "hover",
+    "mechanic": "bloom",
+    "duration": 1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "flower",
+      "bloom",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Flower2",
+    "trigger": "hover",
+    "mechanic": "sway",
+    "duration": 0.9,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "flower2",
+      "sway",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Folder",
+    "trigger": "hover",
+    "mechanic": "open",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Files & Documents",
+    "tags": [
+      "folder",
+      "open",
+      "files",
+      "documents"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Footprints",
+    "trigger": "hover",
+    "mechanic": "walk",
+    "duration": 0.75,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "People & Body",
+    "tags": [
+      "footprints",
+      "walk",
+      "people",
+      "body"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Gamepad2",
+    "trigger": "hover",
+    "mechanic": "play",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Media & Entertainment",
+    "tags": [
+      "gamepad2",
+      "press",
+      "media",
+      "entertainment"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Gauge",
+    "trigger": "hover",
+    "mechanic": "rev",
+    "duration": 1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Charts & Data",
+    "tags": [
+      "gauge",
+      "rev",
+      "charts",
+      "data"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Gift",
+    "trigger": "hover",
+    "mechanic": "shake",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Commerce & Finance",
+    "tags": [
+      "gift",
+      "unwrap",
+      "commerce",
+      "finance"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Glasses",
+    "trigger": "hover",
+    "mechanic": "adjust",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "People & Body",
+    "tags": [
+      "glasses",
+      "peek",
+      "people",
+      "body"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Globe",
+    "trigger": "hover",
+    "mechanic": "spin",
+    "duration": 1.1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Miscellaneous",
+    "tags": [
+      "globe",
+      "spin",
+      "miscellaneous"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "GraduationCap",
+    "trigger": "hover",
+    "mechanic": "toss",
+    "duration": 0.95,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "graduation-cap",
+      "toss",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Grape",
+    "trigger": "hover",
+    "mechanic": "dangle",
+    "duration": 0.95,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Food & Drink",
+    "tags": [
+      "grape",
+      "ripple",
+      "food",
+      "drink"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Grid",
+    "trigger": "hover",
+    "mechanic": "grid",
+    "duration": 0.64,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "grid",
+      "tighten",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Hammer",
+    "trigger": "hover",
+    "mechanic": "strike",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "hammer",
+      "strike",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Handshake",
+    "trigger": "hover",
+    "mechanic": "shake",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "People & Body",
+    "tags": [
+      "handshake",
+      "shake",
+      "people",
+      "body"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "HardDrive",
+    "trigger": "hover",
+    "mechanic": "read",
+    "duration": 0.9,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "hard-drive",
+      "spin",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Hash",
+    "trigger": "hover",
+    "mechanic": "wobble",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Charts & Data",
+    "tags": [
+      "hash",
+      "tag",
+      "charts",
+      "data"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Headphones",
+    "trigger": "hover",
+    "mechanic": "groove",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Media & Entertainment",
+    "tags": [
+      "headphones",
+      "bob",
+      "media",
+      "entertainment"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Heart",
+    "trigger": "hover",
+    "mechanic": "beat",
+    "duration": 0.85,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Health & Science",
+    "tags": [
+      "heart",
+      "beat",
+      "health",
+      "science"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "HeartPulse",
+    "trigger": "hover",
+    "mechanic": "beat",
+    "duration": 0.85,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Health & Science",
+    "tags": [
+      "heart-pulse",
+      "beat",
+      "health",
+      "science"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "HelpCircle",
+    "trigger": "hover",
+    "mechanic": "wonder",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Status & Alerts",
+    "tags": [
+      "help-circle",
+      "wonder",
+      "status",
+      "alerts"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Home",
+    "trigger": "hover",
+    "mechanic": "enter",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Miscellaneous",
+    "tags": [
+      "home",
+      "enter",
+      "miscellaneous"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Hourglass",
+    "trigger": "hover",
+    "mechanic": "flip",
+    "duration": 1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Time & Calendar",
+    "tags": [
+      "hourglass",
+      "pour",
+      "time",
+      "calendar"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "IceCreamCone",
+    "trigger": "hover",
+    "mechanic": "wobble",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Food & Drink",
+    "tags": [
+      "ice-cream-cone",
+      "drip",
+      "food",
+      "drink"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Image",
+    "trigger": "hover",
+    "mechanic": "rise",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Media & Entertainment",
+    "tags": [
+      "image",
+      "pan",
+      "media",
+      "entertainment"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Inbox",
+    "trigger": "hover",
+    "mechanic": "receive",
+    "duration": 0.5,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Files & Documents",
+    "tags": [
+      "inbox",
+      "drop",
+      "files",
+      "documents"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "InfinityIcon",
+    "trigger": "hover",
+    "mechanic": "loop",
+    "duration": 1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Miscellaneous",
+    "tags": [
+      "infinity-icon",
+      "flow",
+      "miscellaneous"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Info",
+    "trigger": "hover",
+    "mechanic": "info",
+    "duration": 0.5,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Status & Alerts",
+    "tags": [
+      "info",
+      "tilt",
+      "status",
+      "alerts"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Kanban",
+    "trigger": "hover",
+    "mechanic": "shuffle",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "kanban",
+      "progress",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Key",
+    "trigger": "hover",
+    "mechanic": "turn",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Security & Access",
+    "tags": [
+      "key",
+      "turn",
+      "security",
+      "access"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Keyboard",
+    "trigger": "hover",
+    "mechanic": "type",
+    "duration": 0.71,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "keyboard",
+      "type",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "KeyRound",
+    "trigger": "hover",
+    "mechanic": "turn",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Security & Access",
+    "tags": [
+      "key-round",
+      "turn",
+      "security",
+      "access"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Lamp",
+    "trigger": "hover",
+    "mechanic": "swing",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "lamp",
+      "switch",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Landmark",
+    "trigger": "hover",
+    "mechanic": "rise",
+    "duration": 0.66,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "landmark",
+      "stand",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Layers",
+    "trigger": "hover",
+    "mechanic": "spread",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Miscellaneous",
+    "tags": [
+      "layers",
+      "expand",
+      "miscellaneous"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "LayoutGrid",
+    "trigger": "hover",
+    "mechanic": "shuffle",
+    "duration": 0.74,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "layout-grid",
+      "pulse",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Leaf",
+    "trigger": "hover",
+    "mechanic": "sway",
+    "duration": 0.95,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "leaf",
+      "grow",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Lightbulb",
+    "trigger": "hover",
+    "mechanic": "glow",
+    "duration": 0.85,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "lightbulb",
+      "light",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "LineChart",
+    "trigger": "hover",
+    "mechanic": "trace",
+    "duration": 0.55,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Charts & Data",
+    "tags": [
+      "line-chart",
+      "plot",
+      "charts",
+      "data"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Link",
+    "trigger": "hover",
+    "mechanic": "link",
+    "duration": 0.35,
+    "ease": "cubic-bezier(0.42, 1.67, 0.21, 0.9)",
+    "stiffness": null,
+    "category": "Miscellaneous",
+    "tags": [
+      "link",
+      "miscellaneous"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "ListChecks",
+    "trigger": "hover",
+    "mechanic": "check",
+    "duration": 0.61,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "list-checks",
+      "check",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Loader",
+    "trigger": "hover",
+    "mechanic": "load",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "loader",
+      "spin",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Locate",
+    "trigger": "hover",
+    "mechanic": "locate",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Arrows & Navigation",
+    "tags": [
+      "locate",
+      "fix",
+      "arrows",
+      "navigation"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Lock",
+    "trigger": "hover",
+    "mechanic": "unlock",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Security & Access",
+    "tags": [
+      "lock",
+      "unlock",
+      "security",
+      "access"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "LogIn",
+    "trigger": "hover",
+    "mechanic": "enter",
+    "duration": 0.35,
+    "ease": "cubic-bezier(0.42, 1.67, 0.21, 0.9)",
+    "stiffness": null,
+    "category": "Miscellaneous",
+    "tags": [
+      "log-in",
+      "enter",
+      "miscellaneous"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "LogOut",
+    "trigger": "hover",
+    "mechanic": "exit",
+    "duration": 0.35,
+    "ease": "cubic-bezier(0.42, 1.67, 0.21, 0.9)",
+    "stiffness": null,
+    "category": "Miscellaneous",
+    "tags": [
+      "log-out",
+      "exit",
+      "miscellaneous"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Mail",
+    "trigger": "hover",
+    "mechanic": "open",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Communication",
+    "tags": [
+      "mail",
+      "flap",
+      "communication"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "MailCheck",
+    "trigger": "hover",
+    "mechanic": "check",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Communication",
+    "tags": [
+      "mail-check",
+      "confirm",
+      "communication"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "MailOpen",
+    "trigger": "hover",
+    "mechanic": "open",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Communication",
+    "tags": [
+      "mail-open",
+      "peek",
+      "communication"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "MailPlus",
+    "trigger": "hover",
+    "mechanic": "add",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Communication",
+    "tags": [
+      "mail-plus",
+      "compose",
+      "communication"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "MailX",
+    "trigger": "hover",
+    "mechanic": "cross",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Communication",
+    "tags": [
+      "mail-x",
+      "reject",
+      "communication"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Map",
+    "trigger": "hover",
+    "mechanic": "fold",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Arrows & Navigation",
+    "tags": [
+      "map",
+      "unfold",
+      "arrows",
+      "navigation"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "MapPin",
+    "trigger": "hover",
+    "mechanic": "drop",
+    "duration": 0.75,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Arrows & Navigation",
+    "tags": [
+      "map-pin",
+      "drop",
+      "arrows",
+      "navigation"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Mars",
+    "trigger": "hover",
+    "mechanic": "point",
+    "duration": 0.35,
+    "ease": "cubic-bezier(0.42, 1.67, 0.21, 0.9)",
+    "stiffness": null,
+    "category": "People & Body",
+    "tags": [
+      "mars",
+      "fly",
+      "people",
+      "body"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Medal",
+    "trigger": "hover",
+    "mechanic": "swing",
+    "duration": 0.95,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "medal",
+      "shine",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Menu",
+    "trigger": "hover",
+    "mechanic": "shuffle",
+    "duration": 0.66,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "menu",
+      "cross",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "MessageCircle",
+    "trigger": "hover",
+    "mechanic": "chat",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Communication",
+    "tags": [
+      "message-circle",
+      "type",
+      "communication"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "MessageSquare",
+    "trigger": "hover",
+    "mechanic": "chat",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Communication",
+    "tags": [
+      "message-square",
+      "reply",
+      "communication"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Mic",
+    "trigger": "hover",
+    "mechanic": "speak",
+    "duration": 0.65,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Communication",
+    "tags": [
+      "mic",
+      "speak",
+      "communication"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "MicOff",
+    "trigger": "hover",
+    "mechanic": "mute",
+    "duration": 0.45,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Communication",
+    "tags": [
+      "mic-off",
+      "mute",
+      "communication"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Microscope",
+    "trigger": "hover",
+    "mechanic": "focus",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Health & Science",
+    "tags": [
+      "microscope",
+      "adjust",
+      "health",
+      "science"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Milestone",
+    "trigger": "hover",
+    "mechanic": "sway",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Arrows & Navigation",
+    "tags": [
+      "milestone",
+      "reach",
+      "arrows",
+      "navigation"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Milk",
+    "trigger": "hover",
+    "mechanic": "pour",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Food & Drink",
+    "tags": [
+      "milk",
+      "pour",
+      "food",
+      "drink"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Minus",
+    "trigger": "hover",
+    "mechanic": "pulse",
+    "duration": 0.5,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "minus",
+      "pop",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Monitor",
+    "trigger": "hover",
+    "mechanic": "flicker",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "monitor",
+      "on",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Moon",
+    "trigger": "hover",
+    "mechanic": "rock",
+    "duration": 1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "moon",
+      "tilt",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "MoonStar",
+    "trigger": "hover",
+    "mechanic": "twinkle",
+    "duration": 1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "moon-star",
+      "twinkle",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Mountain",
+    "trigger": "hover",
+    "mechanic": "rise",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "mountain",
+      "reveal",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "MountainSnow",
+    "trigger": "hover",
+    "mechanic": "snow",
+    "duration": 0.55,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "mountain-snow",
+      "drift",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "MousePointer",
+    "trigger": "hover",
+    "mechanic": "click",
+    "duration": 0.4,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "mouse-pointer",
+      "click",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Move",
+    "trigger": "hover",
+    "mechanic": "move",
+    "duration": 0.35,
+    "ease": "cubic-bezier(0.42, 1.67, 0.21, 0.9)",
+    "stiffness": null,
+    "category": "Arrows & Navigation",
+    "tags": [
+      "move",
+      "drag",
+      "arrows",
+      "navigation"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Music",
+    "trigger": "hover",
+    "mechanic": "groove",
+    "duration": 0.9,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Media & Entertainment",
+    "tags": [
+      "music",
+      "bob",
+      "media",
+      "entertainment"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Navigation",
+    "trigger": "hover",
+    "mechanic": "point",
+    "duration": 0.35,
+    "ease": "cubic-bezier(0.42, 1.67, 0.21, 0.9)",
+    "stiffness": null,
+    "category": "Arrows & Navigation",
+    "tags": [
+      "navigation",
+      "point",
+      "arrows"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Navigation2",
+    "trigger": "hover",
+    "mechanic": "point",
+    "duration": 0.35,
+    "ease": "cubic-bezier(0.42, 1.67, 0.21, 0.9)",
+    "stiffness": null,
+    "category": "Arrows & Navigation",
+    "tags": [
+      "navigation2",
+      "spin",
+      "arrows",
+      "navigation"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Network",
+    "trigger": "hover",
+    "mechanic": "sync",
+    "duration": 0.69,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "network",
+      "send",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Nfc",
+    "trigger": "hover",
+    "mechanic": "tap",
+    "duration": 0.74,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "nfc",
+      "pulse",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Orbit",
+    "trigger": "hover",
+    "mechanic": "orbit",
+    "duration": 1.2,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Health & Science",
+    "tags": [
+      "orbit",
+      "revolve",
+      "health",
+      "science"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Package",
+    "trigger": "hover",
+    "mechanic": "hop",
+    "duration": 0.75,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Commerce & Finance",
+    "tags": [
+      "package",
+      "wobble",
+      "commerce",
+      "finance"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Package2",
+    "trigger": "hover",
+    "mechanic": "hop",
+    "duration": 0.75,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Commerce & Finance",
+    "tags": [
+      "package2",
+      "unpack",
+      "commerce",
+      "finance"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Paintbrush",
+    "trigger": "hover",
+    "mechanic": "paint",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "paintbrush",
+      "stroke",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Palette",
+    "trigger": "hover",
+    "mechanic": "mix",
+    "duration": 0.64,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "palette",
+      "paint",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Palmtree",
+    "trigger": "hover",
+    "mechanic": "sway",
+    "duration": 0.9,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "palmtree",
+      "sway",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Paperclip",
+    "trigger": "hover",
+    "mechanic": "wiggle",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Files & Documents",
+    "tags": [
+      "paperclip",
+      "clip",
+      "files",
+      "documents"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Pause",
+    "trigger": "hover",
+    "mechanic": "pause",
+    "duration": 0.55,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Media & Entertainment",
+    "tags": [
+      "pause",
+      "media",
+      "entertainment"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "PawPrint",
+    "trigger": "hover",
+    "mechanic": "press",
+    "duration": 0.56,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Animals",
+    "tags": [
+      "paw-print",
+      "press",
+      "animals"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Pencil",
+    "trigger": "hover",
+    "mechanic": "write",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Miscellaneous",
+    "tags": [
+      "pencil",
+      "write",
+      "miscellaneous"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Percent",
+    "trigger": "hover",
+    "mechanic": "turn",
+    "duration": 0.85,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Commerce & Finance",
+    "tags": [
+      "percent",
+      "orbit",
+      "commerce",
+      "finance"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Phone",
+    "trigger": "hover",
+    "mechanic": "ring",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Communication",
+    "tags": [
+      "phone",
+      "ring",
+      "communication"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "PhoneCall",
+    "trigger": "hover",
+    "mechanic": "ring",
+    "duration": 0.64,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Communication",
+    "tags": [
+      "phone-call",
+      "signal",
+      "communication"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "PhoneIncoming",
+    "trigger": "hover",
+    "mechanic": "incoming",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Communication",
+    "tags": [
+      "phone-incoming",
+      "in",
+      "communication"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "PhoneOff",
+    "trigger": "hover",
+    "mechanic": "hangup",
+    "duration": 0.45,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Communication",
+    "tags": [
+      "phone-off",
+      "hangup",
+      "communication"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "PhoneOutgoing",
+    "trigger": "hover",
+    "mechanic": "outgoing",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Communication",
+    "tags": [
+      "phone-outgoing",
+      "out",
+      "communication"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "PieChart",
+    "trigger": "hover",
+    "mechanic": "slice",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Charts & Data",
+    "tags": [
+      "pie-chart",
+      "pull",
+      "charts",
+      "data"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "PiggyBank",
+    "trigger": "hover",
+    "mechanic": "wobble",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Commerce & Finance",
+    "tags": [
+      "piggy-bank",
+      "drop",
+      "commerce",
+      "finance"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Pill",
+    "trigger": "hover",
+    "mechanic": "turn",
+    "duration": 0.85,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Health & Science",
+    "tags": [
+      "pill",
+      "roll",
+      "health",
+      "science"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Pin",
+    "trigger": "hover",
+    "mechanic": "pin",
+    "duration": 0.75,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Arrows & Navigation",
+    "tags": [
+      "pin",
+      "stick",
+      "arrows",
+      "navigation"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Pizza",
+    "trigger": "hover",
+    "mechanic": "wobble",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Food & Drink",
+    "tags": [
+      "pizza",
+      "lift",
+      "food",
+      "drink"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Play",
+    "trigger": "hover",
+    "mechanic": "press",
+    "duration": 0.5,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Media & Entertainment",
+    "tags": [
+      "play",
+      "media",
+      "entertainment"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Plug",
+    "trigger": "hover",
+    "mechanic": "plug",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "plug",
+      "plugin",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Plus",
+    "trigger": "hover",
+    "mechanic": "turn",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "plus",
+      "pop",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Popcorn",
+    "trigger": "hover",
+    "mechanic": "pop",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Food & Drink",
+    "tags": [
+      "popcorn",
+      "pop",
+      "food",
+      "drink"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "PoundSterling",
+    "trigger": "hover",
+    "mechanic": "flip",
+    "duration": 0.85,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Commerce & Finance",
+    "tags": [
+      "pound-sterling",
+      "cash",
+      "commerce",
+      "finance"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Presentation",
+    "trigger": "hover",
+    "mechanic": "present",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Files & Documents",
+    "tags": [
+      "presentation",
+      "point",
+      "files",
+      "documents"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Puzzle",
+    "trigger": "hover",
+    "mechanic": "fit",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "puzzle",
+      "trace",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "QrCode",
+    "trigger": "hover",
+    "mechanic": "scan",
+    "duration": 0.84,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "qr-code",
+      "scan",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Radio",
+    "trigger": "hover",
+    "mechanic": "broadcast",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Media & Entertainment",
+    "tags": [
+      "radio",
+      "broadcast",
+      "media",
+      "entertainment"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Rainbow",
+    "trigger": "hover",
+    "mechanic": "arc",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "rainbow",
+      "arc",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Receipt",
+    "trigger": "hover",
+    "mechanic": "print",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Commerce & Finance",
+    "tags": [
+      "receipt",
+      "total",
+      "commerce",
+      "finance"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Recycle",
+    "trigger": "hover",
+    "mechanic": "cycle",
+    "duration": 1.3,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Miscellaneous",
+    "tags": [
+      "recycle",
+      "loop",
+      "miscellaneous"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "RefreshCw",
+    "trigger": "hover",
+    "mechanic": "refresh",
+    "duration": 0.85,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "refresh-cw",
+      "spin",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Repeat",
+    "trigger": "hover",
+    "mechanic": "repeat",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "repeat",
+      "cycle",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Rocket",
+    "trigger": "hover",
+    "mechanic": "launch",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "rocket",
+      "launch",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Route",
+    "trigger": "hover",
+    "mechanic": "route",
+    "duration": 0.9,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Arrows & Navigation",
+    "tags": [
+      "route",
+      "travel",
+      "arrows",
+      "navigation"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Rss",
+    "trigger": "hover",
+    "mechanic": "broadcast",
+    "duration": 0.65,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Communication",
+    "tags": [
+      "rss",
+      "broadcast",
+      "communication"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Ruler",
+    "trigger": "hover",
+    "mechanic": "measure",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "ruler",
+      "mark",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Salad",
+    "trigger": "hover",
+    "mechanic": "toss",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Food & Drink",
+    "tags": [
+      "salad",
+      "toss",
+      "food",
+      "drink"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Sandwich",
+    "trigger": "hover",
+    "mechanic": "stack",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Food & Drink",
+    "tags": [
+      "sandwich",
+      "squash",
+      "food",
+      "drink"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Satellite",
+    "trigger": "hover",
+    "mechanic": "signal",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Communication",
+    "tags": [
+      "satellite",
+      "transmit",
+      "communication"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Save",
+    "trigger": "hover",
+    "mechanic": "save",
+    "duration": 0.45,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "save",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "ScanFace",
+    "trigger": "hover",
+    "mechanic": "scan",
+    "duration": 0.75,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Media & Entertainment",
+    "tags": [
+      "scan-face",
+      "recognize",
+      "media",
+      "entertainment"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "ScanLine",
+    "trigger": "hover",
+    "mechanic": "scan",
+    "duration": 1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Media & Entertainment",
+    "tags": [
+      "scan-line",
+      "scan",
+      "media",
+      "entertainment"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Scissors",
+    "trigger": "hover",
+    "mechanic": "snip",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "scissors",
+      "snip",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Search",
+    "trigger": "hover",
+    "mechanic": "search",
+    "duration": 1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "search",
+      "scan",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Send",
+    "trigger": "hover",
+    "mechanic": "send",
+    "duration": 0.9,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Communication",
+    "tags": [
+      "send",
+      "fly",
+      "communication"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "SendHorizontal",
+    "trigger": "hover",
+    "mechanic": "send",
+    "duration": 0.9,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Communication",
+    "tags": [
+      "send-horizontal",
+      "fly",
+      "communication"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Server",
+    "trigger": "hover",
+    "mechanic": "blink",
+    "duration": 0.95,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "server",
+      "ping",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Settings",
+    "trigger": "hover",
+    "mechanic": "turn",
+    "duration": 1.1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "settings",
+      "turn",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Share",
+    "trigger": "hover",
+    "mechanic": "share",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Miscellaneous",
+    "tags": [
+      "share",
+      "spread",
+      "miscellaneous"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Shell",
+    "trigger": "hover",
+    "mechanic": "spiral",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Animals",
+    "tags": [
+      "shell",
+      "unwind",
+      "animals"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Shield",
+    "trigger": "hover",
+    "mechanic": "guard",
+    "duration": 0.85,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Security & Access",
+    "tags": [
+      "shield",
+      "guard",
+      "security",
+      "access"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "ShieldAlert",
+    "trigger": "hover",
+    "mechanic": "alert",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Security & Access",
+    "tags": [
+      "shield-alert",
+      "shake",
+      "security",
+      "access"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "ShieldCheck",
+    "trigger": "hover",
+    "mechanic": "verify",
+    "duration": 0.85,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Security & Access",
+    "tags": [
+      "shield-check",
+      "verify",
+      "security",
+      "access"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Shirt",
+    "trigger": "hover",
+    "mechanic": "sway",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "shirt",
+      "stretch",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "ShoppingBag",
+    "trigger": "hover",
+    "mechanic": "lift",
+    "duration": 0.75,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Commerce & Finance",
+    "tags": [
+      "shopping-bag",
+      "swing",
+      "commerce",
+      "finance"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "ShoppingCart",
+    "trigger": "hover",
+    "mechanic": "roll",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Commerce & Finance",
+    "tags": [
+      "shopping-cart",
+      "roll",
+      "commerce",
+      "finance"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Shrink",
+    "trigger": "hover",
+    "mechanic": "shrink",
+    "duration": 0.35,
+    "ease": "cubic-bezier(0.42, 1.67, 0.21, 0.9)",
+    "stiffness": null,
+    "category": "Arrows & Navigation",
+    "tags": [
+      "shrink",
+      "collapse",
+      "arrows",
+      "navigation"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Shuffle",
+    "trigger": "hover",
+    "mechanic": "shuffle",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "shuffle",
+      "mix",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Signal",
+    "trigger": "hover",
+    "mechanic": "signal",
+    "duration": 0.74,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "signal",
+      "bars",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Signpost",
+    "trigger": "hover",
+    "mechanic": "sway",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Arrows & Navigation",
+    "tags": [
+      "signpost",
+      "creak",
+      "arrows",
+      "navigation"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Siren",
+    "trigger": "hover",
+    "mechanic": "alarm",
+    "duration": 0.9,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Security & Access",
+    "tags": [
+      "siren",
+      "alert",
+      "security",
+      "access"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "SkipForward",
+    "trigger": "hover",
+    "mechanic": "skip",
+    "duration": 0.35,
+    "ease": "cubic-bezier(0.42, 1.67, 0.21, 0.9)",
+    "stiffness": null,
+    "category": "Media & Entertainment",
+    "tags": [
+      "skip-forward",
+      "skip",
+      "media",
+      "entertainment"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Sliders",
+    "trigger": "hover",
+    "mechanic": "adjust",
+    "duration": 0.86,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "sliders",
+      "adjust",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Smartphone",
+    "trigger": "hover",
+    "mechanic": "buzz",
+    "duration": 0.5,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "smartphone",
+      "buzz",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Smile",
+    "trigger": "hover",
+    "mechanic": "smile",
+    "duration": 0.5,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Status & Alerts",
+    "tags": [
+      "smile",
+      "grin",
+      "status",
+      "alerts"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Snowflake",
+    "trigger": "hover",
+    "mechanic": "spin",
+    "duration": 1.2,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "snowflake",
+      "spin",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Soup",
+    "trigger": "hover",
+    "mechanic": "steam",
+    "duration": 1.09,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Food & Drink",
+    "tags": [
+      "soup",
+      "steam",
+      "food",
+      "drink"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Sparkles",
+    "trigger": "hover",
+    "mechanic": "twinkle",
+    "duration": 0.65,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "sparkles",
+      "twinkle",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Sprout",
+    "trigger": "hover",
+    "mechanic": "sway",
+    "duration": 0.9,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "sprout",
+      "unfurl",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Star",
+    "trigger": "hover",
+    "mechanic": "shine",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Status & Alerts",
+    "tags": [
+      "star",
+      "lit",
+      "status",
+      "alerts"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "StarOff",
+    "trigger": "hover",
+    "mechanic": "dim",
+    "duration": 0.45,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Status & Alerts",
+    "tags": [
+      "star-off",
+      "cross",
+      "status",
+      "alerts"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Stethoscope",
+    "trigger": "hover",
+    "mechanic": "listen",
+    "duration": 0.5,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Health & Science",
+    "tags": [
+      "stethoscope",
+      "listen",
+      "health",
+      "science"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Store",
+    "trigger": "hover",
+    "mechanic": "open",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Commerce & Finance",
+    "tags": [
+      "store",
+      "awning",
+      "commerce",
+      "finance"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Sun",
+    "trigger": "hover",
+    "mechanic": "shine",
+    "duration": 0.85,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "sun",
+      "shine",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "SunMoon",
+    "trigger": "hover",
+    "mechanic": "shine",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "sun-moon",
+      "cycle",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Sunrise",
+    "trigger": "hover",
+    "mechanic": "rise",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "sunrise",
+      "rise",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Sunset",
+    "trigger": "hover",
+    "mechanic": "set",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "sunset",
+      "set",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Sword",
+    "trigger": "hover",
+    "mechanic": "slash",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "sword",
+      "slash",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Syringe",
+    "trigger": "hover",
+    "mechanic": "inject",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Health & Science",
+    "tags": [
+      "syringe",
+      "inject",
+      "health",
+      "science"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Tablet",
+    "trigger": "hover",
+    "mechanic": "tilt",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "tablet",
+      "rotate",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Tag",
+    "trigger": "hover",
+    "mechanic": "swing",
+    "duration": 0.95,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Commerce & Finance",
+    "tags": [
+      "tag",
+      "swing",
+      "commerce",
+      "finance"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Target",
+    "trigger": "hover",
+    "mechanic": "aim",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "target",
+      "focus",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Telescope",
+    "trigger": "hover",
+    "mechanic": "look",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Health & Science",
+    "tags": [
+      "telescope",
+      "aim",
+      "health",
+      "science"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Tent",
+    "trigger": "hover",
+    "mechanic": "open",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "tent",
+      "pitch",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Terminal",
+    "trigger": "hover",
+    "mechanic": "type",
+    "duration": 1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "terminal",
+      "run",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "TestTube",
+    "trigger": "hover",
+    "mechanic": "slosh",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Health & Science",
+    "tags": [
+      "test-tube",
+      "fizz",
+      "health",
+      "science"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Thermometer",
+    "trigger": "hover",
+    "mechanic": "measure",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "thermometer",
+      "rise",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "ThermometerSnowflake",
+    "trigger": "hover",
+    "mechanic": "chill",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "thermometer-snowflake",
+      "drop",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "ThermometerSun",
+    "trigger": "hover",
+    "mechanic": "heat",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "thermometer-sun",
+      "rise",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "ThumbsDown",
+    "trigger": "hover",
+    "mechanic": "dislike",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "People & Body",
+    "tags": [
+      "thumbs-down",
+      "drop",
+      "people",
+      "body"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "ThumbsUp",
+    "trigger": "hover",
+    "mechanic": "like",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "People & Body",
+    "tags": [
+      "thumbs-up",
+      "cheer",
+      "people",
+      "body"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Ticket",
+    "trigger": "hover",
+    "mechanic": "punch",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Files & Documents",
+    "tags": [
+      "ticket",
+      "tear",
+      "files",
+      "documents"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Timer",
+    "trigger": "hover",
+    "mechanic": "tick",
+    "duration": 1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Time & Calendar",
+    "tags": [
+      "timer",
+      "start",
+      "time",
+      "calendar"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "ToggleLeft",
+    "trigger": "hover",
+    "mechanic": "switch",
+    "duration": 0.35,
+    "ease": "cubic-bezier(0.42, 1.67, 0.21, 0.9)",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "toggle-left",
+      "switch",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Tornado",
+    "trigger": "hover",
+    "mechanic": "twist",
+    "duration": 0.84,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "tornado",
+      "swirl",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Trash",
+    "trigger": "hover",
+    "mechanic": "open",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Status & Alerts",
+    "tags": [
+      "trash",
+      "open",
+      "status",
+      "alerts"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Trees",
+    "trigger": "hover",
+    "mechanic": "sway",
+    "duration": 1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "trees",
+      "sway",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "TrendingDown",
+    "trigger": "hover",
+    "mechanic": "trend",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Charts & Data",
+    "tags": [
+      "trending-down",
+      "drop",
+      "charts",
+      "data"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "TrendingUp",
+    "trigger": "hover",
+    "mechanic": "trend",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Charts & Data",
+    "tags": [
+      "trending-up",
+      "climb",
+      "charts",
+      "data"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Trophy",
+    "trigger": "hover",
+    "mechanic": "win",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "trophy",
+      "raise",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Truck",
+    "trigger": "hover",
+    "mechanic": "drive",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Commerce & Finance",
+    "tags": [
+      "truck",
+      "drive",
+      "commerce",
+      "finance"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Tv",
+    "trigger": "hover",
+    "mechanic": "tune",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Media & Entertainment",
+    "tags": [
+      "tv",
+      "flicker",
+      "media",
+      "entertainment"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Umbrella",
+    "trigger": "hover",
+    "mechanic": "open",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "umbrella",
+      "open",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Unlock",
+    "trigger": "hover",
+    "mechanic": "lock",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Security & Access",
+    "tags": [
+      "unlock",
+      "lock",
+      "security",
+      "access"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Upload",
+    "trigger": "hover",
+    "mechanic": "lift",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "upload",
+      "bounce",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Usb",
+    "trigger": "hover",
+    "mechanic": "plug",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "usb",
+      "connect",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "User",
+    "trigger": "hover",
+    "mechanic": "nod",
+    "duration": 0.55,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "People & Body",
+    "tags": [
+      "user",
+      "nod",
+      "people",
+      "body"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "UserMinus",
+    "trigger": "hover",
+    "mechanic": "remove",
+    "duration": 0.5,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "People & Body",
+    "tags": [
+      "user-minus",
+      "remove",
+      "people",
+      "body"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "UserPlus",
+    "trigger": "hover",
+    "mechanic": "add",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "People & Body",
+    "tags": [
+      "user-plus",
+      "add",
+      "people",
+      "body"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Users",
+    "trigger": "hover",
+    "mechanic": "group",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "People & Body",
+    "tags": [
+      "users",
+      "huddle",
+      "people",
+      "body"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Utensils",
+    "trigger": "hover",
+    "mechanic": "set",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Food & Drink",
+    "tags": [
+      "utensils",
+      "pickup",
+      "food",
+      "drink"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "UtensilsCrossed",
+    "trigger": "hover",
+    "mechanic": "cross",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Food & Drink",
+    "tags": [
+      "utensils-crossed",
+      "clash",
+      "food",
+      "drink"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Venus",
+    "trigger": "hover",
+    "mechanic": "hop",
+    "duration": 0.75,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "People & Body",
+    "tags": [
+      "venus",
+      "settle",
+      "people",
+      "body"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Video",
+    "trigger": "hover",
+    "mechanic": "record",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Media & Entertainment",
+    "tags": [
+      "video",
+      "record",
+      "media",
+      "entertainment"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "VideoOff",
+    "trigger": "hover",
+    "mechanic": "off",
+    "duration": 0.45,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Media & Entertainment",
+    "tags": [
+      "video-off",
+      "stop",
+      "media",
+      "entertainment"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Voicemail",
+    "trigger": "hover",
+    "mechanic": "play",
+    "duration": 0.62,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Communication",
+    "tags": [
+      "voicemail",
+      "record",
+      "communication"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Volume1",
+    "trigger": "hover",
+    "mechanic": "play",
+    "duration": 0.5,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Media & Entertainment",
+    "tags": [
+      "volume1",
+      "hum",
+      "media",
+      "entertainment"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Volume2",
+    "trigger": "hover",
+    "mechanic": "play",
+    "duration": 0.65,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Media & Entertainment",
+    "tags": [
+      "volume2",
+      "play",
+      "media",
+      "entertainment"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "VolumeX",
+    "trigger": "hover",
+    "mechanic": "mute",
+    "duration": 0.45,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Media & Entertainment",
+    "tags": [
+      "volume-x",
+      "mute",
+      "media",
+      "entertainment"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Wallet",
+    "trigger": "hover",
+    "mechanic": "open",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Commerce & Finance",
+    "tags": [
+      "wallet",
+      "open",
+      "commerce",
+      "finance"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Watch",
+    "trigger": "hover",
+    "mechanic": "tick",
+    "duration": 1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "watch",
+      "strap",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Waves",
+    "trigger": "hover",
+    "mechanic": "flow",
+    "duration": 1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "waves",
+      "ripple",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Waypoints",
+    "trigger": "hover",
+    "mechanic": "route",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Arrows & Navigation",
+    "tags": [
+      "waypoints",
+      "ping",
+      "arrows",
+      "navigation"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Webcam",
+    "trigger": "hover",
+    "mechanic": "focus",
+    "duration": 0.5,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Media & Entertainment",
+    "tags": [
+      "webcam",
+      "capture",
+      "media",
+      "entertainment"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Wheat",
+    "trigger": "hover",
+    "mechanic": "sway",
+    "duration": 0.95,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Food & Drink",
+    "tags": [
+      "wheat",
+      "sway",
+      "food",
+      "drink"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Wifi",
+    "trigger": "hover",
+    "mechanic": "signal",
+    "duration": 0.61,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "wifi",
+      "connect",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "WifiOff",
+    "trigger": "hover",
+    "mechanic": "off",
+    "duration": 0.45,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "wifi-off",
+      "cut",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Wind",
+    "trigger": "hover",
+    "mechanic": "blow",
+    "duration": 1,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Weather & Nature",
+    "tags": [
+      "wind",
+      "blow",
+      "weather",
+      "nature"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Wine",
+    "trigger": "hover",
+    "mechanic": "swirl",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Food & Drink",
+    "tags": [
+      "wine",
+      "swirl",
+      "food",
+      "drink"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Wrench",
+    "trigger": "hover",
+    "mechanic": "tighten",
+    "duration": 0.8,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Objects & Tools",
+    "tags": [
+      "wrench",
+      "tighten",
+      "objects",
+      "tools"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "X",
+    "trigger": "hover",
+    "mechanic": "turn",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Interface & Actions",
+    "tags": [
+      "x",
+      "spin",
+      "interface",
+      "actions"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "XCircle",
+    "trigger": "hover",
+    "mechanic": "turn",
+    "duration": 0.6,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Status & Alerts",
+    "tags": [
+      "xcircle",
+      "reject",
+      "status",
+      "alerts"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "Zap",
+    "trigger": "hover",
+    "mechanic": "flash",
+    "duration": 0.7,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "zap",
+      "strike",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  },
+  {
+    "name": "ZapOff",
+    "trigger": "hover",
+    "mechanic": "off",
+    "duration": 0.45,
+    "ease": "easeInOut",
+    "stiffness": null,
+    "category": "Devices & Tech",
+    "tags": [
+      "zap-off",
+      "cut",
+      "devices",
+      "tech"
+    ],
+    "aliases": [],
+    "contributors": [
+      "ferhadsultan"
+    ],
+    "deprecated": false
+  }
+]

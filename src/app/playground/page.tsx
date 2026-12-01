@@ -4,7 +4,7 @@ import { Playground } from "@/components/Playground";
 
 export const metadata: Metadata = {
   title: "Playground",
-  description: "Customize and preview all 328 moticon animated React icons.",
+  description: "Customize and preview all 328 moticon animated React icons, flat or in 3D.",
 };
 
 export default function PlaygroundPage() {

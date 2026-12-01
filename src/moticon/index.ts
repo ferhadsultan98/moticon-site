@@ -1,3 +1,5 @@
+"use client";
+
 export { Heart } from "./icons/Heart";
 export { Bell } from "./icons/Bell";
 export { Star } from "./icons/Star";
@@ -326,4 +328,13 @@ export { Grape } from "./icons/Grape";
 export { Cherry } from "./icons/Cherry";
 export { Citrus } from "./icons/Citrus";
 export { FishSymbol } from "./icons/FishSymbol";
-export type { MoticonIconProps } from "./icons/types";
+export type {
+  MoticonIconProps,
+  MoticonHandle,
+  MoticonTrigger,
+  IconNode,
+  IconPart,
+  IconMotion,
+  IconLevels,
+} from "./core/types";
+export { createIcon, type MoticonIcon } from "./core/createIcon";
