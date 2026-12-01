@@ -8,7 +8,7 @@
 import * as THREE from "three";
 import { SVGLoader } from "three/examples/jsm/loaders/SVGLoader.js";
 import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
-import type { IconNode } from "@/moticon";
+import type { IconNode } from "../core/types";
 
 export const TUBE_RADIUS = 1.1;
 /** Sides around each tube: smooth outlines and clean crossings at 400 px. */

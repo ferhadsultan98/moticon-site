@@ -2,8 +2,8 @@
 
 import { forwardRef, useEffect, useImperativeHandle, useRef, useState } from "react";
 import { iconComponents, iconMeta } from "@/lib/icons";
-import { colorsFor } from "@/three/palette";
-import type { View3D } from "@/three/stage";
+import { colorsFor } from "@/moticon/three/palette";
+import type { View3D } from "@/moticon/three/stage";
 
 export interface Icon3DHandle {
   play(): void;
@@ -58,7 +58,7 @@ export const Icon3D = forwardRef<
 ) {
   const el = useRef<HTMLDivElement>(null);
   const view = useRef<View3D | null>(null);
-  const stageRef = useRef<import("@/three/stage").Stage3D | null>(null);
+  const stageRef = useRef<import("@/moticon/three/stage").Stage3D | null>(null);
   const [ready, setReady] = useState(false);
   const [built, setBuilt] = useState(false);
   const onBuiltRef = useRef(onBuilt);
@@ -70,7 +70,7 @@ export const Icon3D = forwardRef<
   const palette = colorsFor(meta?.category ?? "Miscellaneous");
   const mainColor = color ?? palette.color;
   const accentColor = accent ?? palette.accent;
-  // Like <model-viewer>'s poster: while three.js loads, show the pre-rendered
+  // A poster, as 3D viewers do: while three.js loads, show the pre-rendered
   // image of this very icon, then fade to the live shape drawn on top of it.
   // The images use the category colors, so other colors fall back to the flat icon.
   const [posterColors] = useState(() => mainColor === palette.color && accentColor === palette.accent);
@@ -86,7 +86,7 @@ export const Icon3D = forwardRef<
   useEffect(() => {
     let cancelled = false;
     let registered: View3D | null = null;
-    import("@/three/stage").then(({ getStage }) => {
+    import("@/moticon/three/stage").then(({ getStage }) => {
       const stage = getStage();
       if (cancelled || !stage || !el.current || !Flat) return;
       stageRef.current = stage;

@@ -9,9 +9,9 @@ import { SyntaxCode } from "@/components/SyntaxCode";
 import { MotionTimeline } from "@/components/MotionTimeline";
 import { useAutoReplay } from "@/components/useAutoReplay";
 import { Icon3D, type Icon3DHandle } from "@/components/three/Icon3D";
-import { downloadGlb, downloadPng, modelViewerSnippet } from "@/components/three/download";
+import { code3D, downloadGlb, downloadPng } from "@/components/three/download";
 import { useReplay3D } from "@/components/three/useReplay3D";
-import { colorsFor, PALETTE } from "@/three/palette";
+import { colorsFor, PALETTE } from "@/moticon/three/palette";
 
 const SWATCHES = Array.from(new Set(Object.values(PALETTE).map((p) => p.color))).slice(0, 10);
 
@@ -81,7 +81,7 @@ export function Playground() {
     loop ? "animate loop" : null,
   ].filter(Boolean);
   const code = is3d
-    ? modelViewerSnippet(meta.name)
+    ? code3D(meta.name, { color: color3d && color3d !== base.color ? color3d : undefined, speed })
     : `import { ${meta.name} } from "moticon";\n\n<${meta.name}\n  ${props.join("\n  ")}\n/>`;
   const darkStage = surface === "#0b0e14" || surface === "#0f2a1d";
 
@@ -274,7 +274,7 @@ export function Playground() {
 
       <section className="code-editor mt-4 min-w-0 overflow-hidden">
         <div className="code-editor-toolbar flex flex-wrap items-center justify-between gap-3 px-4 py-2.5">
-          <span className="font-mono text-xs text-muted">{is3d ? `${meta.name}-3d.html` : `${meta.name}.tsx`}</span>
+          <span className="font-mono text-xs text-muted">{meta.name}.tsx</span>
           <div className="flex items-center gap-4">
             {is3d && (
               <>
@@ -307,8 +307,8 @@ export function Playground() {
         </pre>
         {is3d && (
           <p className="border-t border-border px-5 py-3 text-xs text-muted">
-            3D icons come as files: download the PNG and GLB, then show the model with Google&rsquo;s model-viewer, or open it in
-            Blender, Spline or any glTF viewer.
+            3D icons come from <code className="font-mono">moticon/3d</code> and need three.js:{" "}
+            <code className="font-mono">npm install moticon motion three</code>. The PNG and GLB buttons export this icon as files.
           </p>
         )}
       </section>

@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { iconComponents, iconMeta } from "@/lib/icons";
-import { colorsFor } from "@/three/palette";
+import { colorsFor } from "@/moticon/three/palette";
 
 export const STILL_SIZE = 320;
 
@@ -14,19 +14,20 @@ export function StillRenderer() {
   // Development hook for checking shapes from the console.
   useEffect(() => {
     Promise.all([
-      import("@/three/geometry"),
-      import("@/three/stage"),
+      import("@/moticon/three/geometry"),
+      import("@/moticon/three/stage"),
       import("three"),
       import("three/examples/jsm/environments/RoomEnvironment.js"),
-    ]).then(([geometry, stage, THREE, room]) => {
-      (window as unknown as { __audit: unknown }).__audit = { geometry, stage, iconComponents, iconMeta, colorsFor, THREE, RoomEnvironment: room.RoomEnvironment };
+      import("@/moticon/three"),
+    ]).then(([geometry, stage, THREE, room, pkg3d]) => {
+      (window as unknown as { __audit: unknown }).__audit = { geometry, stage, iconComponents, iconMeta, colorsFor, THREE, RoomEnvironment: room.RoomEnvironment, pkg3d };
     });
   }, []);
 
   async function run() {
     setRunning(true);
     setError(null);
-    const { getStage } = await import("@/three/stage");
+    const { getStage } = await import("@/moticon/three/stage");
     const stage = getStage();
     if (!stage) {
       setError("WebGL is not available in this browser.");

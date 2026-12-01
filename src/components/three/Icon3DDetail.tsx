@@ -4,12 +4,12 @@ import Link from "next/link";
 import { useMemo, useRef, useState } from "react";
 import { ArrowRight, Download, RefreshCw } from "@/moticon";
 import { iconComponents, iconMeta, type IconMeta } from "@/lib/icons";
-import { colorsFor, PALETTE } from "@/three/palette";
+import { colorsFor, PALETTE } from "@/moticon/three/palette";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { MotionTimeline, motionLength } from "@/components/MotionTimeline";
 import { Icon3D, type Icon3DHandle } from "@/components/three/Icon3D";
 import { Tile3D } from "@/components/three/ThreeGallery";
-import { downloadGlb, downloadPng, modelViewerSnippet } from "@/components/three/download";
+import { code3D, downloadGlb, downloadPng } from "@/components/three/download";
 import { useReplay3D } from "@/components/three/useReplay3D";
 import { CodeBlock } from "@/components/CodeBlock";
 
@@ -215,9 +215,10 @@ export function Icon3DDetail({ name }: { name: string }) {
       </div>
 
       <section className="mt-4">
-        <CodeBlock code={modelViewerSnippet(name)} lang="html" />
+        <CodeBlock code={code3D(name, { color: color === base.color ? undefined : color, speed })} />
         <p className="mt-2 text-xs text-muted">
-          Download the GLB and PNG above, then show the model on any web page with Google&rsquo;s model-viewer.
+          Install with <code className="font-mono">npm install moticon motion three</code>. The code follows the color and speed
+          you pick.
         </p>
       </section>
 

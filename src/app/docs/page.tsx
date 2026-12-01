@@ -5,7 +5,6 @@ import { Footer } from "@/components/Footer";
 import { DocsDemo } from "@/components/DocsDemo";
 import { LevelsDemo } from "@/components/LevelsDemo";
 import { ThreeDocsDemo } from "@/components/three/ThreeDocsDemo";
-import { modelViewerSnippet } from "@/components/three/download";
 import { iconMeta } from "@/lib/icons";
 
 export const metadata: Metadata = {
@@ -88,6 +87,40 @@ const accessibleCode = `<button aria-label="Open notifications">
   <Bell />
 </button>`;
 
+const install3dCode = `npm install moticon motion three`;
+
+const usage3dCode = `import { Bell, Rocket } from "moticon/3d";
+
+export function EmptyInbox() {
+  return (
+    <button>
+      <Bell size={120} /> Turn on notifications
+    </button>
+  );
+}
+
+<Rocket size={200} color="#8b5cf6" speed={1.25} />`;
+
+const props3dCode = `interface Moticon3DProps {
+  size?: number | string;             // default: 96
+  color?: string;                     // main color, default: the icon's own
+  accent?: string;                    // its smallest part, like a bell's clapper
+  speed?: number;                     // 2 = twice as fast, default: 1
+  trigger?: "auto" | "self" | "none"; // default: "auto"
+  animate?: boolean;                  // play and hold a pose while true
+  playOnView?: boolean | "always";    // play when scrolled into view
+  poster?: string;                    // image shown until the shape is drawn
+  onReady?: () => void;               // the shape has been drawn
+}`;
+
+const export3dCode = `import { Bell, render3DImage, export3DModel } from "moticon/3d";
+
+// A transparent PNG as a data URL
+const png = render3DImage(Bell, { size: 1024, color: "#ffb21f" });
+
+// A binary glTF model, ready to save as bell.glb
+const glb = await export3DModel(Bell, { color: "#ffb21f" });`;
+
 // Two parts, the way multi-product docs (Tabler, Lucide) group their menus:
 // the npm package first, then the 3D set, which ships as files.
 const GROUPS = [
@@ -113,8 +146,10 @@ const GROUPS = [
     title: "3D icons",
     sections: [
       { id: "3d-overview", label: "Overview" },
-      { id: "3d-downloads", label: "Downloads" },
-      { id: "3d-web", label: "On a web page" },
+      { id: "3d-install", label: "Install" },
+      { id: "3d-usage", label: "Usage" },
+      { id: "3d-props", label: "Props" },
+      { id: "3d-export", label: "PNG and GLB" },
     ],
   },
 ];
@@ -153,20 +188,20 @@ export default function DocsPage() {
           <p className="eyebrow">Documentation</p>
           <h1 className="font-display mt-3 text-4xl font-bold tracking-[-0.035em] sm:text-5xl">Get started with moticon</h1>
           <p className="mt-4 text-lg leading-8 text-muted">
-            moticon comes in two parts: animated React icons you install from npm, and the same icons as 3D shapes you download
-            as files.
+            moticon comes in two parts, both in one npm package: animated React icons, and the same icons as glossy 3D shapes
+            from <Code>moticon/3d</Code>.
           </p>
 
           <div className="mt-8 grid gap-3 sm:grid-cols-2">
             <a href="#react" className="card group block p-5 transition-shadow hover:shadow-[var(--shadow)]">
               <p className="text-xs font-semibold uppercase tracking-[0.08em] text-faint">Part 1</p>
               <p className="mt-2 text-base font-semibold text-foreground">React icons</p>
-              <p className="mt-1 text-sm leading-6 text-muted">An npm package. Typed components that play from the button they sit in.</p>
+              <p className="mt-1 text-sm leading-6 text-muted">Typed SVG components that play from the button they sit in.</p>
             </a>
             <a href="#3d" className="card group block p-5 transition-shadow hover:shadow-[var(--shadow)]">
               <p className="text-xs font-semibold uppercase tracking-[0.08em] text-faint">Part 2</p>
               <p className="mt-2 text-base font-semibold text-foreground">3D icons</p>
-              <p className="mt-1 text-sm leading-6 text-muted">Glossy 3D versions of every icon, as transparent PNGs and GLB models.</p>
+              <p className="mt-1 text-sm leading-6 text-muted">Every icon as a lit 3D shape with the same motion, drawn with three.js.</p>
             </a>
           </div>
 
@@ -258,46 +293,51 @@ export default function DocsPage() {
           </Section>
 
           <PartHeader id="3d" part="Part 2" title="3D icons">
-            Every icon again, as a glossy, lit 3D shape with the same motion. The 3D set ships as files you download from this
-            site, not through npm.
+            Every icon again, as a glossy, lit 3D shape with the same motion. Same package, its own entry:{" "}
+            <Code>moticon/3d</Code>.
           </PartHeader>
 
           <Section id="3d-overview" title="Overview">
             <p>
-              Each 3D icon keeps its motion and turns toward the pointer while it is hovered. Hover one below, or click it to open
-              its page. All {iconMeta.length} are on the <Link href="/3d" className="text-foreground underline underline-offset-4">3D page</Link>.
+              A 3D icon plays from the control around it, like the flat ones, and turns toward the pointer while it is hovered.
+              Hover one below, or click it to open its page. All {iconMeta.length} are on the{" "}
+              <Link href="/3d" className="text-foreground underline underline-offset-4">3D page</Link>.
             </p>
             <ThreeDocsDemo />
           </Section>
 
-          <Section id="3d-downloads" title="Downloads">
+          <Section id="3d-install" title="Install">
+            <p>The 3D set draws with three.js, so add it next to moticon and Motion:</p>
+            <CodeBlock code={install3dCode} lang="bash" />
             <p>
-              Open any icon on the 3D page, or switch the playground to 3D, pick a color, then download it in either format:
+              The flat icons never load three.js. Only pages that import from <Code>moticon/3d</Code> do, and every 3D icon on a
+              page shares one WebGL renderer.
             </p>
-            <ul className="space-y-2">
-              <li className="flex gap-3">
-                <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
-                <span>
-                  <span className="font-semibold text-foreground">PNG</span>: a transparent 1024&nbsp;px render at rest, for
-                  slides, posts and design files.
-                </span>
-              </li>
-              <li className="flex gap-3">
-                <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
-                <span>
-                  <span className="font-semibold text-foreground">GLB</span>: the 3D model in your colors with its glossy
-                  materials, about one unit tall. It opens in Blender, Spline or any glTF viewer.
-                </span>
-              </li>
-            </ul>
           </Section>
 
-          <Section id="3d-web" title="On a web page">
+          <Section id="3d-usage" title="Usage">
+            <p>Import a 3D icon by the same name as the flat one and give it a size. Each icon comes in its own colors.</p>
+            <CodeBlock code={usage3dCode} />
+          </Section>
+
+          <Section id="3d-props" title="Props">
+            <p>The same idea as the flat props, plus colors for the shape. All of them are optional.</p>
+            <CodeBlock code={props3dCode} lang="ts" />
             <p>
-              Google&rsquo;s model-viewer shows a GLB on any web page, with the PNG as its poster while the model loads. Put both
-              files next to your page:
+              A ref gives you <Code>start()</Code> and <Code>stop()</Code>, like the flat icons.
             </p>
-            <CodeBlock code={modelViewerSnippet("Bell")} lang="html" />
+          </Section>
+
+          <Section id="3d-export" title="PNG and GLB">
+            <p>
+              Turn any 3D icon into a transparent PNG or a GLB model, in your colors. The GLB keeps its glossy materials, stands
+              about one unit tall and opens in Blender, Spline or any glTF viewer.
+            </p>
+            <CodeBlock code={export3dCode} />
+            <p>
+              No code needed for a one-off: every icon&rsquo;s page on the{" "}
+              <Link href="/3d" className="text-foreground underline underline-offset-4">3D page</Link> has PNG and GLB buttons.
+            </p>
           </Section>
 
           <div className="card mt-14 flex flex-col items-start justify-between gap-4 p-6 sm:flex-row sm:items-center">

@@ -22,16 +22,12 @@ export async function downloadGlb(handle: Icon3DHandle | null, name: string) {
   window.setTimeout(() => URL.revokeObjectURL(url), 5000);
 }
 
-/** Using a downloaded GLB on any web page, with Google's <model-viewer>. */
-export function modelViewerSnippet(name: string) {
-  return `<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"></script>
+/** How to use a 3D icon from the package, with the props the user picked. */
+export function code3D(name: string, { color, speed = 1 }: { color?: string; speed?: number } = {}) {
+  const props = ["size={160}", color ? `color="${color}"` : null, speed !== 1 ? `speed={${speed}}` : null].filter(Boolean);
+  return `import { ${name} } from "moticon/3d";
 
-<model-viewer
-  src="/${name}-3d.glb"
-  poster="/${name}-3d.png"
-  alt="${name}"
-  camera-controls
-  shadow-intensity="1"
-  touch-action="pan-y"
-></model-viewer>`;
+export function Example() {
+  return <${name} ${props.join(" ")} />;
+}`;
 }

@@ -1,7 +1,7 @@
 // A 3D version of one moticon icon: the same shapes as tubes, the same
 // motion parts mapped onto pivot groups, plus a turn in depth.
 import * as THREE from "three";
-import type { IconMotion, IconNode, IconPart } from "@/moticon";
+import type { IconMotion, IconNode, IconPart } from "../core/types";
 import { iconGeometry, toScene } from "./geometry";
 
 type Easing = string | readonly number[];

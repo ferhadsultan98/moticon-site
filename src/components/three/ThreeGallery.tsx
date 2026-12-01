@@ -4,7 +4,7 @@ import Link from "next/link";
 import { memo, useEffect, useMemo, useRef, useState } from "react";
 import { Search } from "@/moticon";
 import { iconMeta } from "@/lib/icons";
-import { colorsFor } from "@/three/palette";
+import { colorsFor } from "@/moticon/three/palette";
 import { Icon3D } from "@/components/three/Icon3D";
 
 const FEATURED = ["Bell", "Heart", "Rocket", "Trash", "Settings"];

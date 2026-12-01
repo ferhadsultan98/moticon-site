@@ -36,7 +36,8 @@ const RELEASES: Release[] = [
       {
         kind: "New",
         items: [
-          { title: "A 3D set", text: "All 328 icons as lit 3D shapes that keep their motion and turn toward the pointer.", href: "/3d" },
+          { title: "A 3D set in moticon/3d", text: "All 328 icons as lit 3D shapes that keep their motion and turn toward the pointer, imported like the flat ones.", href: "/docs#3d" },
+          { title: "PNG and GLB export", text: "render3DImage and export3DModel turn any 3D icon into a transparent PNG or a glTF model.", href: "/docs#3d-export" },
           { title: "A page for every 3D icon", text: "Color, speed, background and timeline, with PNG and GLB downloads.", href: "/3d/Bell" },
           { title: "Levels", text: "Wifi, Signal, Volume2, Battery, BatteryFull and Gauge show a value from 0 to 1.", href: "/docs#levels" },
           { title: "playOnView", text: "Icons can play by themselves when they scroll into view.", href: "/docs#on-view" },

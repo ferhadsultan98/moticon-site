@@ -1,3 +1,4 @@
+import { TRIGGER_SELECTOR } from "./trigger";
 import {
   createElement,
   forwardRef,
@@ -68,23 +69,7 @@ const SHAPE_KEYS = new Set([
   "points",
 ]);
 
-const TRIGGER_SELECTOR = [
-  "a[href]",
-  "button",
-  "label",
-  "summary",
-  '[role="button"]',
-  '[role="link"]',
-  '[role="menuitem"]',
-  '[role="menuitemcheckbox"]',
-  '[role="menuitemradio"]',
-  '[role="tab"]',
-  '[role="option"]',
-  '[role="switch"]',
-  '[role="checkbox"]',
-  '[role="radio"]',
-  "[data-moticon-trigger]",
-].join(",");
+
 
 type AnyProps = Record<string, unknown>;
 const M = motion as unknown as Record<string, ComponentType<AnyProps>>;

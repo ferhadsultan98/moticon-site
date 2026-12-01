@@ -1,9 +1,10 @@
-// One WebGL canvas for every 3D icon on the page. Browsers keep only a few
-// live WebGL canvases per page, so each icon draws into its own element's
-// rectangle on this shared canvas instead of owning a canvas.
+// One WebGL renderer for every 3D icon on the page. Browsers keep only a few
+// live WebGL contexts per page, so the renderer draws each icon offscreen and
+// copies it into that icon's own 2D canvas, which scrolls with the page.
 import * as THREE from "three";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
-import type { IconMotion, IconNode } from "@/moticon";
+import type { IconMotion, IconNode } from "../core/types";
+import { TRIGGER_SELECTOR } from "../core/trigger";
 import { Icon3D } from "./icon3d";
 
 export interface ViewOptions {
@@ -18,7 +19,6 @@ export interface ViewOptions {
 }
 
 const BUILDS_PER_FRAME = 2;
-const TRIGGER = 'a[href],button,label,[role="button"],[data-moticon-trigger]';
 /** Blur of the studio light around the icons: soft reflections, no hard light-box edges. */
 const ENV_BLUR = 0.4;
 let viewCount = 0;
@@ -110,7 +110,7 @@ export class View3D {
 
   /** The card or button the icon sits in; the icon only reacts to the pointer over it. */
   trigger() {
-    this.host ??= this.el.closest<HTMLElement>(TRIGGER) ?? this.el;
+    this.host ??= this.el.closest<HTMLElement>(TRIGGER_SELECTOR) ?? this.el;
     return this.host;
   }
 
@@ -397,7 +397,6 @@ export function getStage() {
   if (typeof window === "undefined") return null;
   try {
     stage = new Stage3D();
-    if (process.env.NODE_ENV !== "production") (window as unknown as { __stage3d: Stage3D }).__stage3d = stage;
   } catch {
     stage = null;
   }
